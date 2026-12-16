@@ -124,7 +124,7 @@ export const projects: Project[] = [
     category: 'Typography tool',
     tagline: 'Typography, beautifully organized.',
     description:
-      'Open-source typography organizer and font discovery tool developed within The Ace Base ecosystem.',
+      'Typography organizer and font discovery tool developed within The Ace Base ecosystem. The application code is open source (MIT); the font files are not, and each keeps its own licence.',
     role: 'Designer & developer',
     stack: ['JavaScript', 'React', 'Typography'],
     href: site.typace,

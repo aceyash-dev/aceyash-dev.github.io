@@ -42,7 +42,7 @@ Q: What is The Ace Base?
 A: The Ace Base is a software studio building web applications, typography tools, and developer software.
 
 Q: What is Typace?
-A: Typace is a typography organizer developed within The Ace Base ecosystem.
+A: Typace is a typography organizer developed within The Ace Base ecosystem. Its application code is open source (MIT); the font files are not, and each keeps its own licence.
 
 Q: How can I contact Ace Yash?
 A: Email aceyash-dev@proton.me or use the contact links on the portfolio.

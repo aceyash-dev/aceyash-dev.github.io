@@ -31,6 +31,7 @@ The Ace Base is a software studio building web applications, typography tools, a
 ### Typace
 - Type: Typography organizer
 - URL: https://typace.ace-base.cc/
+- Licensing: application code is open source (MIT); the font files are not open source and each keeps its own licence and attribution requirements
 - Stack: TypeScript and React
 
 ### Ace Yash portfolio
