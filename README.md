@@ -5,7 +5,7 @@ The personal portfolio of **Ace Yash**, developer and founder/CEO of
 site built with React, TypeScript, and Vite, prerendered to static HTML and
 hosted on GitHub Pages.
 
-Canonical URL: <https://aceyash-dev.github.io/>
+Canonical URL: <https://ace.devs.surf/>
 
 ## Design system
 
@@ -118,7 +118,7 @@ In repository settings, set **Pages → Build and deployment → Source → GitH
 
 The canonical URL remains:
 
-- <https://aceyash-dev.github.io/>
+- <https://ace.devs.surf/>
 
 ### Vercel (optional API host)
 
@@ -131,5 +131,5 @@ commit-search API. No credentials are exposed to the browser.
 ## Contact
 
 - GitHub: [@aceyash-dev](https://github.com/aceyash-dev)
-- Portfolio: [aceyash-dev.github.io](https://aceyash-dev.github.io)
+- Portfolio: [ace.devs.surf](https://ace.devs.surf)
 - Email: <aceyash-dev@proton.me>

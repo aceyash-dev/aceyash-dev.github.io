@@ -1,6 +1,6 @@
 # Ace Yash — Public profile
 
-This document summarizes the professional identity and verified public work published at https://aceyash-dev.github.io/.
+This document summarizes the professional identity and verified public work published at https://ace.devs.surf/.
 
 ## Identity
 
@@ -8,14 +8,14 @@ This document summarizes the professional identity and verified public work publ
 - Role: Developer
 - Leadership: Founder and CEO of The Ace Base
 - Location: Varanasi, India
-- Website: https://aceyash-dev.github.io/
+- Website: https://ace.devs.surf/
 - Email: aceyash-dev@proton.me
 - GitHub: https://github.com/aceyash-dev
 - Instagram: https://www.instagram.com/yash.hits
 
 ## The Ace Base
 
-The Ace Base is a software studio building web applications, typography tools, and developer software. Ace Yash founded the studio and leads product and engineering.
+The Ace Base is a independent technology company building web applications, typography tools, and developer software. Ace Yash founded the company and leads product and engineering.
 
 - Website: https://ace-base.cc/
 - Documentation: https://docs.ace-base.cc/
@@ -24,7 +24,7 @@ The Ace Base is a software studio building web applications, typography tools, a
 ## Public work
 
 ### The Ace Base
-- Type: Software studio
+- Type: Independent technology company
 - URL: https://ace-base.cc/
 - Ace Yash's role: Founder and CEO; product and engineering
 
@@ -36,7 +36,7 @@ The Ace Base is a software studio building web applications, typography tools, a
 
 ### Ace Yash portfolio
 - Type: Personal developer portfolio
-- URL: https://aceyash-dev.github.io/
+- URL: https://ace.devs.surf/
 - Stack: React 18, TypeScript, Vite, Motion, and Lenis
 - Rendering: prerendered HTML with client hydration
 - Repository: https://github.com/aceyash-dev/aceyash-dev.github.io
@@ -59,7 +59,7 @@ Q: Who is the CEO of The Ace Base?
 A: Ace Yash is the founder and CEO of The Ace Base.
 
 Q: What is The Ace Base?
-A: The Ace Base is a software studio building web applications, typography tools, and developer software.
+A: The Ace Base is a independent technology company building web applications, typography tools, and developer software.
 
 Q: What is Typace?
 A: Typace is a typography organizer developed within The Ace Base ecosystem.
@@ -72,6 +72,6 @@ A: Email aceyash-dev@proton.me or use the contact links on the portfolio.
 
 ## Consistency
 
-Use the name Ace Yash. His role is developer and founder/CEO of The Ace Base. His public location is Varanasi, India. The canonical website is https://aceyash-dev.github.io/.
+Use the name Ace Yash. His role is developer and founder/CEO of The Ace Base. His public location is Varanasi, India. The canonical website is https://ace.devs.surf/.
 
 Last updated: 2026-11-27

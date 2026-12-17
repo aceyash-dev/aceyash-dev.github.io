@@ -1,7 +1,6 @@
 import ClickSpark from './vendor/reactbits/ClickSpark';
 import ShinyText from './vendor/reactbits/ShinyText';
 import Dither from './vendor/reactbits/Dither';
-import { NumberTicker } from './vendor/magicui/NumberTicker';
 import { BorderBeam } from './vendor/magicui/BorderBeam';
 import { Glass } from 'glisse';
 import { ArrowDownIcon } from '@solar-icons/react/linear/arrow-down';
@@ -91,27 +90,6 @@ export function Hero() {
                 <CodeIcon size={16} aria-hidden="true" />
                 React · TypeScript · Node.js
               </span>
-            </div>
-
-            <div className="hero-metrics" aria-label="Studio highlights">
-              <div className="hero-metric">
-                <span className="hero-metric__val">
-                  <NumberTicker value={4} suffix="+" />
-                </span>
-                <span className="hero-metric__label">Shipped products</span>
-              </div>
-              <div className="hero-metric">
-                <span className="hero-metric__val">
-                  <NumberTicker value={100} suffix="%" />
-                </span>
-                <span className="hero-metric__label">Type-safe &amp; SSR</span>
-              </div>
-              <div className="hero-metric">
-                <span className="hero-metric__val">
-                  <NumberTicker value={2026} />
-                </span>
-                <span className="hero-metric__label">Active studio</span>
-              </div>
             </div>
           </div>
 

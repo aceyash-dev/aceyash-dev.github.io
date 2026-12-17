@@ -34,11 +34,11 @@ export function LeadershipSection() {
             <p className="eyebrow"><b style={{ color: '#ffb286' }}>03</b> — Leadership</p>
 
             <h2 id="ace-base-title">
-              The studio behind <em>the work.</em>
+              The company behind <em>the work.</em>
             </h2>
 
             <p>
-              The Ace Base is a software studio founded by Ace Yash. It builds web applications,
+              The Ace Base is an independent technology company founded by Ace Yash. It builds web applications,
               typography tools, and developer software. Ace Yash leads product and engineering.
             </p>
 

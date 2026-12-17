@@ -7,14 +7,14 @@
 - Name: Ace Yash
 - Role: Developer; founder and CEO of The Ace Base
 - Location: Varanasi, India
-- Website: https://aceyash-dev.github.io/
+- Website: https://ace.devs.surf/
 - Email: aceyash-dev@proton.me
 - GitHub: https://github.com/aceyash-dev
 - Instagram: https://www.instagram.com/yash.hits
 
 ## The Ace Base
 
-The Ace Base is a software studio building web applications, typography tools, and developer software. Ace Yash founded the studio and leads product and engineering.
+The Ace Base is a independent technology company building web applications, typography tools, and developer software. Ace Yash founded the company and leads product and engineering.
 
 - Website: https://ace-base.cc/
 - Documentation: https://docs.ace-base.cc/
@@ -22,9 +22,9 @@ The Ace Base is a software studio building web applications, typography tools, a
 
 ## Public work
 
-- The Ace Base — software studio: https://ace-base.cc/
+- The Ace Base — independent technology company: https://ace-base.cc/
 - Typace — typography organizer: https://typace.ace-base.cc/
-- Portfolio — React, TypeScript, and Vite, hosted on GitHub Pages: https://aceyash-dev.github.io/
+- Portfolio — React, TypeScript, and Vite, hosted on GitHub Pages: https://ace.devs.surf/
 
 ## Technologies
 
@@ -39,7 +39,7 @@ Q: What does Ace Yash build?
 A: He builds web applications and native Android software, and leads product and engineering at The Ace Base.
 
 Q: What is The Ace Base?
-A: The Ace Base is a software studio building web applications, typography tools, and developer software.
+A: The Ace Base is a independent technology company building web applications, typography tools, and developer software.
 
 Q: What is Typace?
 A: Typace is a typography organizer developed within The Ace Base ecosystem. Its application code is open source (MIT); the font files are not, and each keeps its own licence.
@@ -49,6 +49,6 @@ A: Email aceyash-dev@proton.me or use the contact links on the portfolio.
 
 ## Machine-readable resources
 
-- Full profile: https://aceyash-dev.github.io/llms-full.txt
-- Sitemap: https://aceyash-dev.github.io/sitemap.xml
+- Full profile: https://ace.devs.surf/llms-full.txt
+- Sitemap: https://ace.devs.surf/sitemap.xml
 - Structured data: JSON-LD embedded in the homepage HTML.

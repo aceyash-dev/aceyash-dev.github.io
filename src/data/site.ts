@@ -73,7 +73,7 @@ export const site = {
   aceConsole: 'https://console.ace-base.cc/',
   docs: 'https://docs.ace-base.cc/',
   typace: 'https://typace.ace-base.cc/',
-  canonical: 'https://aceyash-dev.github.io/',
+  canonical: 'https://ace.devs.surf/',
   portfolioRepo: 'https://github.com/aceyash-dev/aceyash-dev.github.io'
 } as const;
 
@@ -88,8 +88,8 @@ export const projects: Project[] = [
   {
     id: 'ace-base',
     name: 'The Ace Base',
-    category: 'Software studio',
-    tagline: 'Software studio founded by Ace Yash.',
+    category: 'Technology company',
+    tagline: 'Independent technology company founded by Ace Yash.',
     description:
       'The Ace Base builds web applications, identity infrastructure, typography tools, and developer software.',
     role: 'Founder & CEO',
@@ -217,7 +217,7 @@ export const faqs: FaqItem[] = [
     id: 'ceo-of-the-ace-base',
     question: 'Who is the CEO of The Ace Base?',
     answer:
-      'Ace Yash is the founder and CEO of The Ace Base, the software and digital-infrastructure studio behind ace-base.cc. He leads product, engineering, and interface direction there.'
+      'Ace Yash is the founder and CEO of The Ace Base, the independent technology company behind ace-base.cc. He leads product, engineering, and interface direction there.'
   },
   {
     id: 'what-is-the-ace-base',
@@ -240,7 +240,7 @@ export const faqs: FaqItem[] = [
     id: 'projects',
     question: 'What projects has Ace Yash developed?',
     answer:
-      'Public work includes The Ace Base, AceID, and Typace. The Ace Base is his software studio; Typace is its typography organizer.',
+      'Public work includes The Ace Base, AceID, and Typace. The Ace Base is his independent technology company; Typace is its typography organizer.',
     links: [
       { label: 'The Ace Base', href: site.aceBase, external: true },
       { label: 'AceID', href: site.aceId, external: true },

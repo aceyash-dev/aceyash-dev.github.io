@@ -35,7 +35,7 @@ for (const marker of ['id="work"', 'id="activity"', 'id="ace-base"', 'id="about"
 
 // 3. SEO fundamentals
 check('title present', /<title>Ace Yash/.test(html));
-check('canonical present', html.includes('<link rel="canonical" href="https://aceyash-dev.github.io/" />'));
+check('canonical present', html.includes('<link rel="canonical" href="https://ace.devs.surf/" />'));
 check('meta description present', html.includes('name="description"'));
 check('theme-color present', html.includes('name="theme-color" content="#F7F4EC"'));
 check('single h1', (html.match(/<h1/g) || []).length === 1);
@@ -80,10 +80,10 @@ check('retired project references absent', !['AceMail', 'Browser widgets', '/wid
 // 6. Sitemap + robots content
 const sitemap = existsSync(dist('sitemap.xml')) ? readFileSync(dist('sitemap.xml'), 'utf8') : '';
 check('sitemap well-formed urlset', sitemap.includes('<urlset') && sitemap.includes('</urlset>'));
-check('sitemap locs are canonical', [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].every((m) => m[1].startsWith('https://aceyash-dev.github.io/')));
+check('sitemap locs are canonical', [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].every((m) => m[1].startsWith('https://ace.devs.surf/')));
 check('sitemap excludes retired widgets', !sitemap.includes('/widgets/'));
 const robots = existsSync(dist('robots.txt')) ? readFileSync(dist('robots.txt'), 'utf8') : '';
-check('robots.txt references sitemap', robots.includes('Sitemap: https://aceyash-dev.github.io/sitemap.xml'));
+check('robots.txt references sitemap', robots.includes('Sitemap: https://ace.devs.surf/sitemap.xml'));
 check('robots.txt allows crawling', /User-agent: \*\s*\nAllow: \//.test(robots));
 
 for (const file of ['llms.txt', 'llms-full.txt']) {

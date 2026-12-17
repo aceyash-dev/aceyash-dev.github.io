@@ -1,6 +1,6 @@
 # Ace Yash — Skills
 
-Public summary of the capabilities showcased at https://aceyash-dev.github.io/.
+Public summary of the capabilities showcased at https://ace.devs.surf/.
 This page is kept consistent with the portfolio, llms.txt, and JSON-LD.
 
 ## Web
