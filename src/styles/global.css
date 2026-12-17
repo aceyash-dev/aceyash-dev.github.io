@@ -214,7 +214,7 @@ html {
 .site-header { position: absolute; inset: 0 0 auto; z-index: 100; pointer-events: none; }
 .site-nav { display: flex; align-items: center; max-width: var(--maxw); margin-inline: auto; padding: 1.1rem var(--pad); }
 .wordmark { display: inline-flex; align-items: baseline; gap: 0.4rem; color: var(--ink); font-family: var(--font-display); font-size: 1.42rem; letter-spacing: -0.01em; text-decoration: none; pointer-events: auto; }
-.wordmark sup { font-size: 0.5em; color: var(--orange-deep); }
+.wordmark sup { font-size: 0.5em; color: var(--orange-ink); }
 .wordmark:hover { color: var(--orange-ink); }
 .floating-dock-shell { position: fixed; inset: auto 0 calc(env(safe-area-inset-bottom, 0px) + 0.65rem); z-index: 120; height: 0; pointer-events: none; }
 .floating-dock-shell .dock {
@@ -1065,7 +1065,7 @@ html {
   margin: 0 auto;
   padding: clamp(1.5rem, 4vw, 3rem) clamp(1.25rem, 4vw, 3rem) 1.25rem;
   border-radius: 2rem;
-  background: var(--orange);
+  background: #b84a17; /* deeper than --orange so cream text clears 4.5:1 */
   color: var(--milk);
   overflow: hidden;
   isolation: isolate;
@@ -1103,7 +1103,7 @@ html {
 }
 .footer-value--link { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; word-break: break-word; }
 .footer-value--link:hover { text-decoration: underline; text-underline-offset: 4px; }
-.footer-link { font-size: 0.95rem; color: var(--orange-ink); font-weight: 600; display: inline-flex; gap: 0.3rem; align-items: center; }
+.footer-link { font-size: 0.95rem; color: #6b2c06; font-weight: 600; display: inline-flex; gap: 0.3rem; align-items: center; }
 .footer-socials { list-style: none; margin: 0; padding: 0; display: flex; gap: 0.5rem; }
 .footer-socials a {
   display: inline-grid;
