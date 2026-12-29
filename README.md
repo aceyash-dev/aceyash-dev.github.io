@@ -14,8 +14,8 @@ Canonical URL: <https://ace.devs.surf/>
   text-safe accent), ink `#24221F`, warm neutral borders. No gradients of
   purple, no neon — one accent, used deliberately.
 - **Typography.** [Instrument Serif](https://fonts.google.com/specimen/Instrument+Serif)
-  for display headlines (roman + italic accents), [Figtree](https://fonts.google.com/specimen/Figtree)
-  for interface and body text.
+  for display headlines (roman + italic accents), and the house **Ace Sans**
+  (self-hosted, 400–800, in `public/fonts/`) for interface and body text.
 - **Icons.** [Solar Icons](https://www.solariconset.com/) via the official
   [`@solar-icons/react`](https://www.npmjs.com/package/@solar-icons/react)
   package (MIT; icons by 480 Design, CC BY 4.0) — Linear style throughout,

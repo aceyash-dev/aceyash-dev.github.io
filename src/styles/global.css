@@ -1,7 +1,43 @@
 /* ============================================================
    Ace Yash — Portfolio design system
-   Milk & Orange editorial — Instrument Serif + Figtree
+   Milk & Orange editorial — Instrument Serif + Ace Sans
    ============================================================ */
+
+@font-face {
+  font-family: 'Ace Sans';
+  src: url('/fonts/AceSans-Regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Ace Sans';
+  src: url('/fonts/AceSans-Medium.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Ace Sans';
+  src: url('/fonts/AceSans-SemiBold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Ace Sans';
+  src: url('/fonts/AceSans-Bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Ace Sans';
+  src: url('/fonts/AceSans-ExtraBold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}
 
 :root {
   /* Color tokens */
@@ -24,7 +60,7 @@
 
   /* Typography */
   --font-display: 'Instrument Serif', Georgia, serif;
-  --font-sans: 'Figtree', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Ace Sans', system-ui, -apple-system, sans-serif;
 
   /* Scale */
   --step--1: clamp(0.78rem, 0.75rem + 0.15vw, 0.87rem);
