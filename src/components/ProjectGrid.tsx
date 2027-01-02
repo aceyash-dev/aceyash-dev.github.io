@@ -194,7 +194,7 @@ export function ProjectGrid() {
         <AccordionGallery
           items={items}
           defaultIndex={0}
-          height={narrow ? 520 : 440}
+          height={narrow ? 640 : 440}
           gap={narrow ? 8 : 10}
           radius={narrow ? 16 : 20}
           expandRatio={narrow ? 0.46 : 0.5}
