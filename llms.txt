@@ -14,7 +14,7 @@
 
 ## The Ace Base
 
-The Ace Base is a independent technology company building web applications, typography tools, and developer software. Ace Yash founded the company and leads product and engineering.
+The Ace Base is an independent technology company building web applications, typography tools, and developer software. Ace Yash founded the company and leads product and engineering.
 
 - Website: https://ace-base.cc/
 - Documentation: https://docs.ace-base.cc/
@@ -39,7 +39,7 @@ Q: What does Ace Yash build?
 A: He builds web applications and native Android software, and leads product and engineering at The Ace Base.
 
 Q: What is The Ace Base?
-A: The Ace Base is a independent technology company building web applications, typography tools, and developer software.
+A: The Ace Base is an independent technology company building web applications, typography tools, and developer software.
 
 Q: What is Typace?
 A: Typace is a typography organizer developed within The Ace Base ecosystem. Its application code is open source (MIT); the font files are not, and each keeps its own licence.
