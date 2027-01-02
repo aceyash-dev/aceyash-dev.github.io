@@ -51,10 +51,11 @@ Canonical URL: <https://ace.devs.surf/>
   copy, chevron, dock tabs, skill checks
 - **Solar Icons** — the static decorative glyphs via `@solar-icons/react`
 - A single hand-written stylesheet (`src/styles/global.css`) — no CSS framework
-- **Design system: Ace ID** — the same tokens as `ace-id/public/css/tokens.css`
-  (`#f5f5f2` / `#111111`, 2px borders, square corners, stepped clip-path
-  notches, `steps()` motion) and Ace ID's pixel faces, Geist Pixel for body and
-  CS Asena Pixel for display, both self-hosted
+- **Design system: Ace ID** — Ace ID's colour tokens (`#f5f5f2` / `#111111`),
+  its pixel faces (Geist Pixel for body, CS Asena Pixel for display, both
+  self-hosted), its `steps()` motion and its 980px content column. Corners and
+  borders stay the portfolio's own: rounded radii and 1px hairlines, not Ace
+  ID's notched 2px frames
 
 No Tailwind, no component-library runtime, no icon-font dependencies.
 

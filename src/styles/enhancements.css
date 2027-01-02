@@ -23,9 +23,9 @@
   align-items: center;
   gap: 0.45rem;
   padding: 0.3rem 0.78rem;
-  border-radius: 0;
+  border-radius: 999px;
   background: color-mix(in srgb, var(--paper) 88%, transparent);
-  border: 2px solid var(--line-strong);
+  border: 1px solid var(--line-strong);
   font-size: 0.76rem;
   font-weight: 650;
   letter-spacing: 0.04em;
@@ -35,7 +35,7 @@
 .site-page-pill__dot {
   width: 0.42rem;
   height: 0.42rem;
-  border-radius: 0;
+  border-radius: 999px;
   background: var(--orange);
 }
 
@@ -65,10 +65,10 @@
 
 /* --- 4-Tab Glisse Liquid Glass Bottom Dock --- */
 .glisse-dock {
-  border-radius: 0;
+  border-radius: 999px;
   padding: 0.38rem;
   background: color-mix(in srgb, var(--paper) 78%, transparent);
-  border: 2px solid color-mix(in srgb, var(--line-strong) 85%, white);
+  border: 1px solid color-mix(in srgb, var(--line-strong) 85%, white);
   box-shadow: 0 18px 42px -18px rgba(17, 17, 17, 0.28);
   --lg-accent: var(--orange);
 }
@@ -87,7 +87,7 @@
   min-width: 2.75rem;
   padding: 0 0.75rem;
   border: none;
-  border-radius: 0;
+  border-radius: 999px;
   background: transparent;
   color: var(--muted);
   font-size: 0.84rem;
@@ -104,7 +104,7 @@
 .glisse-dock__pill {
   position: absolute;
   inset: 0;
-  border-radius: 0;
+  border-radius: 999px;
   background: linear-gradient(135deg, var(--orange-deep), var(--orange));
   box-shadow: 0 6px 18px -6px rgba(17, 17, 17, 0.65);
   z-index: 0;
@@ -182,7 +182,7 @@
   display: inline-block;
   width: 0.5rem;
   height: 0.5rem;
-  border-radius: 0;
+  border-radius: 999px;
   background: #176b3a;
   box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
   margin-right: 0.45rem;
@@ -199,7 +199,7 @@
   gap: 0.75rem;
   margin-top: 1.5rem;
   padding-top: 1.25rem;
-  border-top: 2px solid var(--line);
+  border-top: 1px solid var(--line);
   max-width: 30rem;
 }
 .hero-metric {
@@ -221,7 +221,7 @@
   color: var(--muted);
 }
 .glisse-portrait-card {
-  border-radius: 0;
+  border-radius: 1rem;
   padding: 0.7rem 0.95rem;
 }
 .glisse-filter-row {
@@ -242,8 +242,8 @@
 /* --- MagicUI Marquee, BorderBeam, DotPattern & Terminal --- */
 .magic-marquee-shell {
   position: relative;
-  border-top: 2px solid var(--line);
-  border-bottom: 2px solid var(--line);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
   background: var(--milk-2);
   padding: 0.95rem 0;
   overflow: hidden;
@@ -280,9 +280,9 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0.38rem 0.95rem;
-  border-radius: 0;
+  border-radius: 999px;
   background: var(--paper);
-  border: 2px solid var(--line-strong);
+  border: 1px solid var(--line-strong);
   font-size: 0.84rem;
   font-weight: 600;
   color: var(--ink-soft);
@@ -292,7 +292,7 @@
   content: '';
   width: 0.42rem;
   height: 0.42rem;
-  border-radius: 0;
+  border-radius: 999px;
   background: var(--orange);
   flex: none;
 }
@@ -349,8 +349,8 @@
 }
 .project-bento-visual {
   margin-top: 1.25rem;
-  border-radius: 0;
-  border: 2px solid var(--line);
+  border-radius: 1rem;
+  border: 1px solid var(--line);
   background: var(--milk);
   padding: 1rem;
 }
@@ -368,9 +368,9 @@
   flex-direction: column;
   gap: 0.2rem;
   padding: 0.7rem 0.85rem;
-  border-radius: 0;
+  border-radius: 0.75rem;
   background: var(--paper);
-  border: 2px solid var(--line-strong);
+  border: 1px solid var(--line-strong);
   text-decoration: none;
   transition: border-color 0.2s var(--ease), transform 0.2s var(--ease);
 }
@@ -391,10 +391,10 @@
   color: var(--muted);
 }
 .magic-terminal {
-  border-radius: 0;
+  border-radius: 0.9rem;
   background: #121210;
   color: #f5f5f2;
-  border: 2px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   overflow: hidden;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 0.76rem;
@@ -406,7 +406,7 @@
   justify-content: space-between;
   padding: 0.5rem 0.8rem;
   background: rgba(255, 255, 255, 0.04);
-  border-bottom: 2px solid rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 .magic-terminal__dots {
   display: flex;
@@ -415,7 +415,7 @@
 .magic-terminal__dots span {
   width: 0.5rem;
   height: 0.5rem;
-  border-radius: 0;
+  border-radius: 999px;
   background: rgba(247, 244, 236, 0.25);
 }
 .magic-terminal__dots span:first-child { background: #111111; }
@@ -453,8 +453,8 @@
   place-items: center;
   width: 1.85rem;
   height: 1.85rem;
-  border-radius: 0;
-  border: 2px solid rgba(255, 255, 255, 0.14);
+  border-radius: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
   background: rgba(255, 255, 255, 0.08);
   color: #f5f5f2;
   transition: border-color 0.2s var(--ease), background 0.2s var(--ease);
@@ -474,8 +474,8 @@
 .animate-copy-btn--lg {
   width: 3.1rem;
   height: 3.1rem;
-  border-radius: 0;
-  border: 2px solid var(--line-strong);
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
   background: var(--paper);
   color: var(--ink);
 }
@@ -499,9 +499,9 @@
   flex-wrap: wrap;
   gap: 0.35rem;
   padding: 0.3rem;
-  border-radius: 0;
+  border-radius: 999px;
   background: var(--milk-2);
-  border: 2px solid var(--line-strong);
+  border: 1px solid var(--line-strong);
   align-self: flex-start;
 }
 .animate-tabs__trigger {
@@ -509,7 +509,7 @@
   border: none;
   background: transparent;
   padding: 0.45rem 0.95rem;
-  border-radius: 0;
+  border-radius: 999px;
   font-size: 0.84rem;
   font-weight: 600;
   color: var(--muted);
@@ -521,9 +521,9 @@
 .animate-tabs__pill {
   position: absolute;
   inset: 0;
-  border-radius: 0;
+  border-radius: 999px;
   background: var(--paper);
-  border: 2px solid var(--line);
+  border: 1px solid var(--line);
   box-shadow: 0 2px 8px -2px rgba(17, 17, 17, 0.12);
   z-index: 0;
 }
@@ -539,8 +539,8 @@
 .skills-grid .skill-group {
   height: 100%;
   background: var(--paper);
-  border: 2px solid var(--line);
-  border-radius: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
   padding: clamp(1.4rem, 2.4vw, 1.9rem);
 }
 @media (prefers-reduced-motion: reduce) {
