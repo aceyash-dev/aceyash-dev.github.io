@@ -1213,3 +1213,8 @@ main, .site-footer { position: relative; z-index: 1; }
 @media (min-width: 62rem) {
   .lanyard-wrap { justify-self: end; }
 }
+
+/* The gallery covers are the projects' own OG cards (landscape), so show the
+   whole card instead of cropping it to the panel. */
+.projects-gallery .ag-panel__media img { object-fit: contain; }
+.projects-gallery .ag-panel__media { background: var(--milk); }

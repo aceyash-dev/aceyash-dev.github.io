@@ -4,9 +4,10 @@ import { MagicCard } from './vendor/magicui/MagicCard';
 import { ArrowUpRight01Icon } from './vendor/hugeicons-animated/arrow-up-right-01';
 import { Mail01Icon } from './vendor/hugeicons-animated/mail-01';
 import { Buildings3Icon } from '@solar-icons/react/linear/buildings-3';
+import { ChatRoundLineIcon } from '@solar-icons/react/linear/chat-round-line';
 import { SectionHeading } from './SectionHeading';
 import { Reveal } from './Reveal';
-import { BlueskyIcon, GithubIcon, InstagramIcon } from './icons';
+import { GithubIcon, InstagramIcon } from './icons';
 import { site } from '../data/site';
 
 /** Contact — one clear ask, magnetic email CTA, and Animate UI CopyButton. */
@@ -46,9 +47,9 @@ export function ContactSection() {
                 <InstagramIcon size={16} />
                 {site.instagramHandle}
               </a>
-              <a href={site.bluesky} target="_blank" rel="noopener noreferrer">
-                <BlueskyIcon size={16} />
-                {site.blueskyHandle}
+              <a href={site.intridium} target="_blank" rel="noopener noreferrer">
+                <ChatRoundLineIcon size={16} aria-hidden="true" />
+                {site.intridiumHandle}
               </a>
               <a href={site.aceBase} target="_blank" rel="noopener noreferrer">
                 <Buildings3Icon size={16} aria-hidden="true" />

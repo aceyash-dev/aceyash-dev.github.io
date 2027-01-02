@@ -66,12 +66,12 @@ export const site = {
   role: 'Developer',
   jobTitle: 'Developer',
   location: 'Ramnagar, Varanasi, India',
-  email: 'hello@ace-base.cc',
+  email: 'aceyash-dev@proton.me',
   github: 'https://github.com/aceyash-dev',
-  instagram: 'https://www.instagram.com/tab.gl/',
-  instagramHandle: '@tab.gl',
-  bluesky: 'https://bsky.app/profile/ace-base.cc',
-  blueskyHandle: '@ace-base.cc',
+  instagram: 'https://www.instagram.com/yash.tgz/',
+  instagramHandle: '@yash.tgz',
+  intridium: 'https://intridium.com/',
+  intridiumHandle: 'intridium@yash.tgz',
   aceBase: 'https://ace-base.cc/',
   aceId: 'https://identity.ace-base.cc/',
   aceConsole: 'https://console.ace-base.cc/',
@@ -90,7 +90,7 @@ export const navLinks: NavLink[] = [
 export const projects: Project[] = [
   {
     id: 'ace-base',
-    cover: '/covers/ace-base.svg',
+    cover: '/covers/ace-base.webp',
     name: 'The Ace Base',
     category: 'Technology group',
     tagline: 'Independent technology group founded by Ace Yash.',
@@ -108,7 +108,7 @@ export const projects: Project[] = [
   },
   {
     id: 'ace-id',
-    cover: '/covers/ace-id.svg',
+    cover: '/covers/ace-id.webp',
     name: 'Ace ID',
     category: 'Identity service',
     tagline: 'Your ID, your sign-in.',
@@ -125,7 +125,7 @@ export const projects: Project[] = [
   },
   {
     id: 'aidc',
-    cover: '/covers/aidc.svg',
+    cover: '/covers/ace-id.webp',
     name: 'AIDC',
     category: 'Developer console',
     tagline: 'Manage apps that use Ace ID.',
@@ -142,7 +142,7 @@ export const projects: Project[] = [
   },
   {
     id: 'ace-id-sdk',
-    cover: '/covers/ace-id-sdk.svg',
+    cover: '/covers/ace-id.webp',
     name: 'Ace ID SDK',
     category: 'Client libraries',
     tagline: 'Add sign-in to your app.',
@@ -160,7 +160,7 @@ export const projects: Project[] = [
   },
   {
     id: 'aid-cli',
-    cover: '/covers/aid-cli.svg',
+    cover: '/covers/ace-id.webp',
     name: 'Ace ID CLI',
     category: 'Command-line tool',
     tagline: 'Work with Ace ID from a terminal.',
@@ -306,9 +306,9 @@ export const faqs: FaqItem[] = [
     id: 'contact',
     question: 'How can someone contact Ace Yash?',
     answer:
-      'The most direct route is email at hello@ace-base.cc. He is also reachable as @aceyash-dev on GitHub, @tab.gl on Instagram and @ace-base.cc on Bluesky. For anything related to The Ace Base, ace-base.cc is the canonical starting point.',
+      'The most direct route is email at aceyash-dev@proton.me. He is also reachable as @aceyash-dev on GitHub, @yash.tgz on Instagram and intridium@yash.tgz on Intridium. For anything related to The Ace Base, ace-base.cc is the canonical starting point.',
     links: [
-      { label: 'hello@ace-base.cc', href: `mailto:${site.email}` },
+      { label: 'aceyash-dev@proton.me', href: `mailto:${site.email}` },
       { label: 'GitHub', href: site.github, external: true }
     ]
   }
@@ -326,7 +326,7 @@ export const footerColumns: FooterColumn[] = [
       { label: 'Documentation', href: site.docs, external: true },
       { label: 'GitHub', href: site.github, external: true },
       { label: 'Instagram', href: site.instagram, external: true },
-      { label: 'Bluesky', href: site.bluesky, external: true }
+      { label: 'Intridium', href: site.intridium, external: true }
     ]
   },
   {

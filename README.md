@@ -139,4 +139,4 @@ more, so the site is fully static on both hosts.
 
 - GitHub: [@aceyash-dev](https://github.com/aceyash-dev)
 - Portfolio: [ace.devs.surf](https://ace.devs.surf)
-- Email: <hello@ace-base.cc>
+- Email: <aceyash-dev@proton.me>

@@ -8,10 +8,10 @@
 - Role: Developer; founder and CEO of The Ace Base
 - Location: Ramnagar, Varanasi, Uttar Pradesh, India
 - Website: https://ace.devs.surf/
-- Email: hello@ace-base.cc
+- Email: aceyash-dev@proton.me
 - GitHub: https://github.com/aceyash-dev
-- Instagram: https://www.instagram.com/tab.gl/
-- Bluesky: https://bsky.app/profile/ace-base.cc
+- Instagram: https://www.instagram.com/yash.tgz/
+- Intridium: https://intridium.com/ (intridium@yash.tgz)
 
 ## The Ace Base
 
@@ -45,7 +45,7 @@ Q: What is The Ace Base?
 A: The Ace Base is an independent technology group building software, identity services, developer tools and web experiences.
 
 Q: How can I contact Ace Yash?
-A: Email hello@ace-base.cc, or reach him as @aceyash-dev on GitHub, @tab.gl on Instagram and @ace-base.cc on Bluesky.
+A: Email aceyash-dev@proton.me, or reach him as @aceyash-dev on GitHub, @yash.tgz on Instagram and intridium@yash.tgz on Intridium.
 
 ## Machine-readable resources
 
