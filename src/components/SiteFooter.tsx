@@ -1,7 +1,7 @@
 import { Glass } from 'glisse';
-import { ArrowUpIcon } from '@solar-icons/react/linear/arrow-up';
-import { ArrowRightUpIcon } from '@solar-icons/react/linear/arrow-right-up';
-import { LetterOpenedIcon } from '@solar-icons/react/linear/letter-opened';
+import { ArrowUp01Icon } from './vendor/hugeicons-animated/arrow-up-01';
+import { ArrowUpRight01Icon } from './vendor/hugeicons-animated/arrow-up-right-01';
+import { MailOpenIcon } from './vendor/hugeicons-animated/mail-open';
 import { LineHoverLink } from './vendor/vengeance/LineHoverLink';
 import { GithubIcon, InstagramIcon } from './icons';
 import { site } from '../data/site';
@@ -23,14 +23,14 @@ export function SiteFooter() {
             <span className="footer-pill">based in</span>
             <p className="footer-value">Varanasi, India</p>
             <LineHoverLink className="footer-link" variant="slide" href="https://maps.google.com/?q=Varanasi" target="_blank" rel="noopener noreferrer">
-              Google Maps <ArrowRightUpIcon size={14} aria-hidden="true" />
+              Google Maps <ArrowUpRight01Icon size={14} aria-hidden="true" />
             </LineHoverLink>
           </Glass>
 
           <Glass className="footer-card">
             <span className="footer-pill">contact</span>
             <a className="footer-value footer-value--link" href={`mailto:${site.email}`}>
-              <LetterOpenedIcon size={22} aria-hidden="true" />
+              <MailOpenIcon size={22} aria-hidden="true" />
               {site.email}
             </a>
             <ul className="footer-socials" aria-label="Social profiles">
@@ -46,7 +46,7 @@ export function SiteFooter() {
               </li>
               <li>
                 <a href={site.aceBase} target="_blank" rel="noopener noreferrer" aria-label="The Ace Base">
-                  <ArrowRightUpIcon size={18} />
+                  <ArrowUpRight01Icon size={18} />
                 </a>
               </li>
             </ul>
@@ -64,7 +64,7 @@ export function SiteFooter() {
           </span>
           <a className="to-top" href="#top">
             Back to top
-            <ArrowUpIcon size={14} aria-hidden="true" />
+            <ArrowUp01Icon size={14} aria-hidden="true" />
           </a>
         </div>
       </div>

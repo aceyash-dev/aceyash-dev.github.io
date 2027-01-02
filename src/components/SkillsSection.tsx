@@ -5,7 +5,7 @@ import { AnimatedTabs } from './vendor/animate-ui/Tabs';
 import { CodeIcon } from '@solar-icons/react/linear/code';
 import { SmartphoneIcon } from '@solar-icons/react/linear/smartphone';
 import { Pen2Icon } from '@solar-icons/react/linear/pen-2';
-import { CheckCircleIcon } from '@solar-icons/react/linear/check-circle';
+import { CircleCheckIcon } from './vendor/hugeicons-animated/circle-check';
 import { SectionHeading } from './SectionHeading';
 import { skillGroups, type SkillGroup } from '../data/site';
 
@@ -35,7 +35,7 @@ function GroupCard({ group, index }: { group: SkillGroup; index: number }) {
         <ul className="skill-list">
           {group.items.map((item) => (
             <li key={item}>
-              <CheckCircleIcon size={16} aria-hidden="true" />
+              <CircleCheckIcon size={16} aria-hidden="true" />
               {item}
             </li>
           ))}

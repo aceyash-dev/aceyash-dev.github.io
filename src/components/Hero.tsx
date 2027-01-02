@@ -2,9 +2,10 @@ import ClickSpark from './vendor/reactbits/ClickSpark';
 import ShinyText from './vendor/reactbits/ShinyText';
 import Dither from './vendor/reactbits/Dither';
 import { BorderBeam } from './vendor/magicui/BorderBeam';
+import { NoiseTexture } from './vendor/magicui/NoiseTexture';
 import { Glass } from 'glisse';
-import { ArrowDownIcon } from '@solar-icons/react/linear/arrow-down';
-import { ArrowRightUpIcon } from '@solar-icons/react/linear/arrow-right-up';
+import { ArrowDown01Icon } from './vendor/hugeicons-animated/arrow-down-01';
+import { ArrowUpRight01Icon } from './vendor/hugeicons-animated/arrow-up-right-01';
 import { Buildings3Icon } from '@solar-icons/react/linear/buildings-3';
 import { CodeIcon } from '@solar-icons/react/linear/code';
 import { MapPointIcon } from '@solar-icons/react/linear/map-point';
@@ -70,11 +71,11 @@ export function Hero() {
             <div className="hero-ctas">
               <a className="btn btn--solid" href="#work">
                 View work
-                <ArrowDownIcon size={17} aria-hidden="true" />
+                <ArrowDown01Icon size={17} aria-hidden="true" />
               </a>
               <a className="btn btn--ghost" href={`mailto:${site.email}`}>
                 Get in touch
-                <ArrowRightUpIcon size={17} aria-hidden="true" />
+                <ArrowUpRight01Icon size={17} aria-hidden="true" />
               </a>
             </div>
 
@@ -103,6 +104,7 @@ export function Hero() {
                 height={460}
                 alt="White flame emblem — Ace Yash's personal mark for The Ace Base"
               />
+              <NoiseTexture frequency={0.9} octaves={4} slope={0.09} noiseOpacity={0.6} />
               <BorderBeam size={200} duration={12} colorFrom="#111111" colorTo="#eaeae4" />
             </figure>
             <Glass className="portrait-card glisse-portrait-card">
@@ -111,14 +113,14 @@ export function Hero() {
                 <a href={site.aceBase} target="_blank" rel="noopener noreferrer">
                   ace-base.cc
                 </a>
-                <ArrowRightUpIcon size={13} aria-hidden="true" />
+                <ArrowUpRight01Icon size={13} aria-hidden="true" />
               </span>
             </Glass>
           </div>
         </div>
 
         <span className="hero-scroll" aria-hidden="true">
-          Scroll <ArrowDownIcon size={13} />
+          Scroll <ArrowDown01Icon size={13} aria-hidden="true" />
         </span>
       </header>
     </ClickSpark>

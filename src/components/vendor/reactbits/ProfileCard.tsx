@@ -6,7 +6,7 @@
  * site's Solar set instead of Hugeicons so no extra dependency is added.
  */
 import { memo, useEffect, useRef, type CSSProperties } from 'react';
-import { LetterOpenedIcon } from '@solar-icons/react/linear/letter-opened';
+import { Mail01Icon } from '../hugeicons-animated/mail-01';
 
 import './ProfileCard.css';
 
@@ -396,7 +396,7 @@ const ProfileCard = ({
                 onClick={onContactClick}
                 aria-label={name ? `${contactText} ${name}` : contactText}
               >
-                <LetterOpenedIcon size={16} aria-hidden="true" />
+                <Mail01Icon size={16} aria-hidden="true" />
                 {contactText}
               </button>
             )}

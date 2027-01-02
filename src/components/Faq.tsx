@@ -1,5 +1,5 @@
 import { useId, useState } from 'react';
-import { AltArrowDownIcon } from '@solar-icons/react/linear/alt-arrow-down';
+import { ChevronDownIcon } from './vendor/hugeicons-animated/chevron-down';
 import type { FaqItem } from '../data/site';
 
 /**
@@ -29,7 +29,7 @@ export function Faq({ items }: { items: FaqItem[] }) {
               onClick={() => setOpen(isOpen ? null : item.id)}
             >
               <span>{item.question}</span>
-              <AltArrowDownIcon size={20} aria-hidden="true" />
+              <ChevronDownIcon size={20} aria-hidden="true" />
             </button>
             <div id={panelId} className="faq-a" role="region" aria-labelledby={buttonId}>
               <div className="faq-a__inner">

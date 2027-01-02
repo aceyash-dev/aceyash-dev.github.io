@@ -1,7 +1,7 @@
 import Magnet from './vendor/reactbits/Magnet';
 import { CopyButton } from './vendor/animate-ui/CopyButton';
-import { ArrowRightUpIcon } from '@solar-icons/react/linear/arrow-right-up';
-import { LetterOpenedIcon } from '@solar-icons/react/linear/letter-opened';
+import { ArrowUpRight01Icon } from './vendor/hugeicons-animated/arrow-up-right-01';
+import { Mail01Icon } from './vendor/hugeicons-animated/mail-01';
 import { Buildings3Icon } from '@solar-icons/react/linear/buildings-3';
 import { SectionHeading } from './SectionHeading';
 import { Reveal } from './Reveal';
@@ -62,9 +62,9 @@ export function ContactSection() {
               innerClassName="magnet-inner"
             >
               <a className="btn btn--solid" style={{ fontSize: '1.05rem', padding: '1rem 1.6rem' }} href={`mailto:${site.email}`}>
-                <LetterOpenedIcon size={20} aria-hidden="true" />
+                <Mail01Icon size={20} aria-hidden="true" />
                 {site.email}
-                <ArrowRightUpIcon size={17} aria-hidden="true" />
+                <ArrowUpRight01Icon size={17} aria-hidden="true" />
               </a>
             </Magnet>
             <CopyButton content={site.email} label="Copy email address" className="animate-copy-btn--lg" />

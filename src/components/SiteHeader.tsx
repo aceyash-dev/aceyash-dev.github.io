@@ -1,8 +1,8 @@
 import { lazy, Suspense } from 'react';
-import { Buildings3Icon } from '@solar-icons/react/linear/buildings-3';
-import { CodeIcon } from '@solar-icons/react/linear/code';
-import { LetterOpenedIcon } from '@solar-icons/react/linear/letter-opened';
-import { TextBoldIcon } from '@solar-icons/react/linear/text-bold';
+import { CodeXmlIcon } from './vendor/hugeicons-animated/code-xml';
+import { UserCircleIcon } from './vendor/hugeicons-animated/user-circle';
+import { SparklesIcon } from './vendor/hugeicons-animated/sparkles';
+import { Mail01Icon } from './vendor/hugeicons-animated/mail-01';
 import { navLinks, type PageId } from '../data/site';
 
 const Dock = lazy(() => import('./vendor/reactbits/Dock'));
@@ -13,10 +13,10 @@ type SiteHeaderProps = {
 };
 
 const icons: Record<PageId, JSX.Element> = {
-  work: <CodeIcon size={20} aria-hidden="true" />,
-  about: <Buildings3Icon size={20} aria-hidden="true" />,
-  skills: <TextBoldIcon size={20} aria-hidden="true" />,
-  contact: <LetterOpenedIcon size={20} aria-hidden="true" />
+  work: <CodeXmlIcon size={20} aria-hidden="true" />,
+  about: <UserCircleIcon size={20} aria-hidden="true" />,
+  skills: <SparklesIcon size={20} aria-hidden="true" />,
+  contact: <Mail01Icon size={20} aria-hidden="true" />
 };
 
 /**

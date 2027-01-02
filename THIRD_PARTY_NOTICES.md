@@ -45,9 +45,24 @@ Files in `src/components/vendor/magicui/` are adapted from
 [Magic UI](https://magicui.design/) ([source repository](https://github.com/magicuidesign/magicui)).
 
 Components used: `BlurFade`, `BorderBeam`, `DotPattern`, `Marquee`,
-`NumberTicker`, `ScrollProgress`, and `Terminal`.
+`NoiseTexture` (the grain over images and panels), `NumberTicker`,
+`ScrollProgress`, and `Terminal`.
 
 License: **MIT** — Copyright (c) Magic UI.
+
+## Hugeicons Animated
+
+Files in `src/components/vendor/hugeicons-animated/` come from
+[Hugeicons Animated](https://hugeicons-animated.com/) by Enes Gules
+([source repository](https://github.com/enesgules/hugeicons-animated)).
+
+Icons used: `arrow-down-01`, `arrow-up-01`, `arrow-up-right-01`,
+`chevron-down`, `circle-check`, `code-xml`, `copy-01`, `external-link`,
+`github`, `mail-01`, `mail-open`, `sparkles`, and `user-circle`, plus the shared
+`use-icon-animation` hook.
+
+License: **MIT** — icon shapes from the free Hugeicons set
+(`@hugeicons/core-free-icons`, MIT).
 
 ## Vengeance UI
 

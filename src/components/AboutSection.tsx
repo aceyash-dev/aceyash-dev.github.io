@@ -1,4 +1,5 @@
 import { Faq } from './Faq';
+import { NoiseTexture } from './vendor/magicui/NoiseTexture';
 import { Reveal } from './Reveal';
 import { SectionHeading } from './SectionHeading';
 import { faqs, profileFacts } from '../data/site';
@@ -31,6 +32,7 @@ export function AboutSection() {
                 loading="lazy"
                 decoding="async"
               />
+              <NoiseTexture frequency={0.9} octaves={4} slope={0.09} noiseOpacity={0.6} />
             </figure>
             <span className="about-portrait__label" aria-hidden="true">
               Ace / Yash

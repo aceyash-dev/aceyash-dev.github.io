@@ -45,9 +45,11 @@ Canonical URL: <https://ace.devs.surf/>
   `ProfileCard` (the ID card), `RotatingText` (hero meta line), `ShinyText`
   (hero accent), `SpotlightCard`
 - **Magic UI** components: `BlurFade`, `BorderBeam`, `DotPattern`, `Marquee`,
-  `NumberTicker`, `ScrollProgress`, `Terminal`
+  `NoiseTexture` (grain), `NumberTicker`, `ScrollProgress`, `Terminal`
 - **Vengeance UI** `LineHoverLink` — footer link hover lines
-- **Solar Icons** — Linear icons via `@solar-icons/react`
+- **Hugeicons Animated** — the moving icons on every control: arrows, mail,
+  copy, chevron, dock tabs, skill checks
+- **Solar Icons** — the static decorative glyphs via `@solar-icons/react`
 - A single hand-written stylesheet (`src/styles/global.css`) — no CSS framework
 - **Design system: Ace ID** — the same tokens as `ace-id/public/css/tokens.css`
   (`#f5f5f2` / `#111111`, 2px borders, square corners, stepped clip-path
@@ -57,8 +59,8 @@ Canonical URL: <https://ace.devs.surf/>
 No Tailwind, no component-library runtime, no icon-font dependencies.
 
 These are registries, not runtime packages; the small pieces this site uses
-live in `src/components/vendor/reactbits/`, `magicui/` and `vengeance/` with
-notices in [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md). The OriginKit registry
+live in `src/components/vendor/reactbits/`, `magicui/`, `vengeance/` and
+`hugeicons-animated/` with notices in [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md). The OriginKit registry
 (www.originkit.dev) was unreachable from the build environment, so no
 OriginKit code is bundled — see *OriginKit* in the notices for what was
 recreated from their documented patterns instead.

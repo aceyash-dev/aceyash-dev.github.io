@@ -5,7 +5,7 @@ import { BorderBeam } from './vendor/magicui/BorderBeam';
 import { BlurFade } from './vendor/magicui/BlurFade';
 import { Terminal } from './vendor/magicui/Terminal';
 import { CopyButton } from './vendor/animate-ui/CopyButton';
-import { ArrowRightUpIcon } from '@solar-icons/react/linear/arrow-right-up';
+import { ArrowUpRight01Icon } from './vendor/hugeicons-animated/arrow-up-right-01';
 import { SectionHeading } from './SectionHeading';
 import { projects, site, type Project } from '../data/site';
 
@@ -43,7 +43,7 @@ function ProjectVisual({ id }: { id: string }) {
             >
               <span className="ecosystem-node__name">
                 {node.name}
-                <ArrowRightUpIcon size={13} aria-hidden="true" />
+                <ArrowUpRight01Icon size={13} aria-hidden="true" />
               </span>
               <span className="ecosystem-node__meta">{node.meta}</span>
             </a>
@@ -86,7 +86,7 @@ function ProjectBody({ project, index }: { project: Project; index: number }) {
         {...(project.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
         aria-label={`Open ${project.name}`}
       >
-        <ArrowRightUpIcon size={20} aria-hidden="true" />
+        <ArrowUpRight01Icon size={20} aria-hidden="true" />
       </a>
 
       <div className="project-bento-main">
@@ -119,7 +119,7 @@ function ProjectBody({ project, index }: { project: Project; index: number }) {
                 {...(link.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
               >
                 {link.label}
-                <ArrowRightUpIcon size={14} aria-hidden="true" />
+                <ArrowUpRight01Icon size={14} aria-hidden="true" />
               </a>
             ))}
           </span>

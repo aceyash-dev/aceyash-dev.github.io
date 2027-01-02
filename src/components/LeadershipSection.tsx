@@ -1,5 +1,6 @@
 import Dither from './vendor/reactbits/Dither';
 import { BorderBeam } from './vendor/magicui/BorderBeam';
+import { NoiseTexture } from './vendor/magicui/NoiseTexture';
 import { ArrowRightUpIcon } from '@solar-icons/react/linear/arrow-right-up';
 import { Buildings3Icon } from '@solar-icons/react/linear/buildings-3';
 import { GlobalIcon } from '@solar-icons/react/linear/global';
@@ -29,6 +30,7 @@ export function LeadershipSection() {
               clickRipple
             />
           </div>
+          <NoiseTexture className="grain grain--panel" frequency={0.75} octaves={5} slope={0.07} noiseOpacity={0.5} />
           <div className="leadership__inner">
             <p className="eyebrow"><b style={{ color: '#c8c8c2' }}>03</b> — Leadership</p>
 
