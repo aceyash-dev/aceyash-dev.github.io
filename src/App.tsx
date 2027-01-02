@@ -5,8 +5,8 @@ import { MotionConfig } from 'motion/react';
 import { SiteHeader } from './components/SiteHeader';
 import { Hero } from './components/Hero';
 import { ProjectGrid } from './components/ProjectGrid';
+import { IdCardSection } from './components/IdCardSection';
 import { LeadershipSection } from './components/LeadershipSection';
-import { CommitFeed } from './components/CommitFeed';
 import { AboutSection } from './components/AboutSection';
 import { SkillsSection } from './components/SkillsSection';
 import { ContactSection } from './components/ContactSection';
@@ -72,7 +72,7 @@ export default function App() {
             </Marquee>
           </div>
           <ProjectGrid />
-          <CommitFeed />
+          <IdCardSection />
         </div>
 
         <div

@@ -29,7 +29,7 @@ const html = existsSync(indexPath) ? readFileSync(indexPath, 'utf8') : '';
 // 2. Prerendered content
 const rootMatch = html.match(/<div id="root">([\s\S]*?)<\/div>\s*<noscript>/);
 check('root contains prerendered markup', Boolean(rootMatch && rootMatch[1].length > 20000));
-for (const marker of ['id="work"', 'id="activity"', 'id="ace-base"', 'id="about"', 'id="skills"', 'id="contact"', 'The Ace Base', 'Who is Ace Yash?']) {
+for (const marker of ['id="work"', 'id="id-card"', 'id="ace-base"', 'id="about"', 'id="skills"', 'id="contact"', 'The Ace Base', 'Who is Ace Yash?']) {
   check(`markup contains ${marker}`, html.includes(marker));
 }
 
@@ -37,7 +37,7 @@ for (const marker of ['id="work"', 'id="activity"', 'id="ace-base"', 'id="about"
 check('title present', /<title>Ace Yash/.test(html));
 check('canonical present', html.includes('<link rel="canonical" href="https://ace.devs.surf/" />'));
 check('meta description present', html.includes('name="description"'));
-check('theme-color present', html.includes('name="theme-color" content="#F7F4EC"'));
+check('theme-color present', html.includes('name="theme-color" content="#f5f5f2"'));
 check('single h1', (html.match(/<h1/g) || []).length === 1);
 
 // 4. JSON-LD

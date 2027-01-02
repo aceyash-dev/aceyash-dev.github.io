@@ -23,11 +23,13 @@ The Ace Base is an independent technology company building web applications and 
 
 - The Ace Base — independent technology company: https://ace-base.cc/
 - Ace ID — identity and authentication platform: https://identity.ace-base.cc/
+- AIDC — Ace Identity Developer Console: https://console.ace-base.cc/
+- Ace ID SDK & CLI — client libraries for JavaScript, Python, Go, Rust, Dart, Flutter, PHP, Android and iOS, plus the aid CLI: https://docs.ace-base.cc/
 - Portfolio — React, TypeScript, and Vite, hosted on GitHub Pages: https://ace.devs.surf/
 
 ## Technologies
 
-JavaScript, TypeScript, React, HTML, CSS, Vite, Node.js, Android SDK, Git, and GitHub Actions.
+JavaScript, TypeScript, React, HTML, CSS, Vite, Node.js, Go, Rust, PostgreSQL, Cloudflare Workers, Android SDK, Git, and GitHub Actions.
 
 ## Common questions
 

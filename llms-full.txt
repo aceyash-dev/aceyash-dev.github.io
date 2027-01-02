@@ -32,6 +32,20 @@ The Ace Base is an independent technology company building web applications and 
 - URL: https://identity.ace-base.cc/
 - Ace Yash's role: Creator and architect
 - Stack: TypeScript, Go, Rust, OpenID Connect
+- Features: passkeys, authenticator-app MFA, device authorization, PAR, DPoP, client_credentials, remembered consent, a read-only REST API
+
+### AIDC
+- Type: Ace Identity Developer Console
+- URL: https://console.ace-base.cc/
+- Ace Yash's role: Creator and architect
+- What it does: manages Ace ID applications, OAuth clients, redirect URIs and API keys, with analytics and an MCP server
+
+### Ace ID SDK & CLI
+- Type: Client libraries and command-line tool
+- URL: https://docs.ace-base.cc/
+- Ace Yash's role: Creator and maintainer
+- SDK languages: JavaScript, Python, Go, Rust, Dart, Flutter, PHP, Android, iOS
+- CLI: the static aid tool (Zig shell over a Rust core) for Linux, macOS, Windows and Android/Termux
 
 ### Ace Yash portfolio
 - Type: Personal developer portfolio
@@ -42,9 +56,10 @@ The Ace Base is an independent technology company building web applications and 
 
 ## Capabilities
 
-- Web: HTML, CSS, JavaScript, TypeScript, React, Vite, responsive interface development
+- Web: HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS, responsive interface development
+- Systems: Go, Rust, Node.js, PostgreSQL, Supabase, Cloudflare Workers
 - Native: Android SDK
-- Tooling: Node.js, Git, GitHub, GitHub Actions, VS Code, Postman, Figma
+- Tooling: Git, GitHub, GitHub Actions, VS Code, Postman, Figma, Vitest, Playwright
 
 ## Questions and answers
 
@@ -61,7 +76,7 @@ Q: What is The Ace Base?
 A: The Ace Base is an independent technology company building web applications and developer software.
 
 Q: What technologies does Ace Yash use?
-A: JavaScript, TypeScript, React, HTML, CSS, Vite, Node.js, and the Android SDK.
+A: JavaScript, TypeScript, React, HTML, CSS, Vite, Node.js, Go, Rust, PostgreSQL, Cloudflare Workers, and the Android SDK.
 
 Q: How can someone contact Ace Yash?
 A: Email aceyash-dev@proton.me or use the contact links on the portfolio.

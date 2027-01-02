@@ -107,7 +107,7 @@ export const projects: Project[] = [
     category: 'Identity & Auth',
     tagline: 'Fast & secure authentication for non-Googlers.',
     description:
-      'An independent OIDC identity provider with a developer console (AIDC), TypeScript SDK, and Rust CLI.',
+      'An independent OpenID Connect identity provider with passkeys, authenticator-app MFA, device authorization, PAR, DPoP and a read-only REST API.',
     role: 'Creator & Architect',
     stack: ['TypeScript', 'Go', 'Rust', 'OIDC'],
     href: site.aceId,
@@ -117,12 +117,54 @@ export const projects: Project[] = [
       { label: 'Console', href: site.aceConsole, external: true }
     ]
   },
+  {
+    id: 'aidc',
+    name: 'AIDC',
+    category: 'Developer console',
+    tagline: 'Ace Identity Developer Console.',
+    description:
+      'The public console for Ace ID applications: OAuth clients, redirect URIs, API keys, analytics and an MCP server for agents.',
+    role: 'Creator & Architect',
+    stack: ['React', 'Vite', 'OIDC'],
+    href: site.aceConsole,
+    external: true,
+    links: [
+      { label: 'console.ace-base.cc', href: site.aceConsole, external: true },
+      { label: 'Documentation', href: site.docs, external: true }
+    ]
+  },
+  {
+    id: 'ace-id-sdk',
+    name: 'Ace ID SDK & CLI',
+    category: 'Client libraries',
+    tagline: 'Sign in with Ace ID from any stack.',
+    description:
+      'Official client libraries for JavaScript, Python, Go, Rust, Dart, Flutter, PHP, Android and iOS, plus the static aid CLI for managing Ace ID apps.',
+    role: 'Creator & maintainer',
+    stack: ['TypeScript', 'Go', 'Rust', 'Android', 'Swift'],
+    href: site.docs,
+    external: true,
+    links: [
+      { label: 'SDK docs', href: site.docs, external: true },
+      { label: 'GitHub', href: 'https://github.com/tab-gl/aid-sdk', external: true }
+    ]
+  }
 ];
+
+export const idCard = {
+  name: 'Ace Yash',
+  title: 'Founder & CEO, The Ace Base',
+  handle: 'aceyash-dev',
+  status: 'Open to work',
+  statusColor: '#176b3a',
+  avatar: '/me.jpg',
+  email: site.email
+} as const;
 
 export const profileFacts: ProfileFact[] = [
   { label: 'Based in', value: site.location },
   { label: 'Role', value: 'Founder & CEO · The Ace Base', href: site.aceBase, external: true },
-  { label: 'Focus', value: 'Web · Native Android · Interfaces' },
+  { label: 'Focus', value: 'Identity · Developer tools · Interfaces' },
   { label: 'Elsewhere', value: site.instagramHandle, href: site.instagram, external: true }
 ];
 
@@ -137,6 +179,8 @@ export const skillsRail = [
   'Vite',
   'Go',
   'Rust',
+  'PostgreSQL',
+  'Cloudflare Workers',
   'Android SDK'
 ] as const;
 
@@ -152,7 +196,8 @@ export const skillGroups: SkillGroup[] = [
       'TypeScript',
       'React & Vite',
       'Tailwind CSS',
-      'Motion & Lenis'
+      'Motion & Lenis',
+      'Accessible, reduced-motion UI'
     ]
   },
   {
@@ -164,7 +209,9 @@ export const skillGroups: SkillGroup[] = [
       'Go (OIDC & APIs)',
       'Rust (CLI tooling)',
       'Native Android SDK',
-      'REST & OAuth / OIDC'
+      'REST & OAuth / OIDC',
+      'PostgreSQL & Supabase',
+      'Cloudflare Workers'
     ]
   },
   {
@@ -177,7 +224,8 @@ export const skillGroups: SkillGroup[] = [
       'Cloudflare & Vercel',
       'Figma',
       'VS Code',
-      'Postman'
+      'Postman',
+      'Vitest & Playwright'
     ]
   }
 ];
@@ -205,7 +253,7 @@ export const faqs: FaqItem[] = [
     id: 'what-is-the-ace-base',
     question: 'What is The Ace Base?',
     answer:
-      'The Ace Base builds software and digital infrastructure across web applications, identity, developer tools, and user interfaces. Its public footprint includes the documentation site at docs.ace-base.cc.',
+      'The Ace Base builds software and digital infrastructure across web applications, identity, developer tools, and user interfaces. Its public footprint includes Ace ID at identity.ace-base.cc, the AIDC console at console.ace-base.cc, the Ace ID SDK and CLI, and the documentation site at docs.ace-base.cc.',
     links: [
       { label: 'The Ace Base', href: site.aceBase, external: true },
       { label: 'Documentation', href: site.docs, external: true }
@@ -215,16 +263,17 @@ export const faqs: FaqItem[] = [
     id: 'technologies',
     question: 'What technologies does Ace Yash work with?',
     answer:
-      'Ace Yash works with JavaScript, TypeScript, React, HTML5, CSS3, Tailwind CSS and Vite on the web, the Android SDK for native Android, and Node.js on the tooling side, with Git and GitHub Actions for delivery.'
+      'Ace Yash works with JavaScript, TypeScript, React, HTML5, CSS3, Tailwind CSS and Vite on the web; Go, Rust and Node.js on the backend and CLI side; the Android SDK for native Android; PostgreSQL and Supabase for data; and Cloudflare and Vercel for delivery.'
   },
   {
     id: 'projects',
     question: 'What projects has Ace Yash developed?',
     answer:
-      'Public work includes The Ace Base and AceID. The Ace Base is his independent technology company; AceID is its identity and authentication platform.',
+      'Public work includes The Ace Base, Ace ID, AIDC, and the Ace ID SDK and CLI. The Ace Base is his independent technology company; Ace ID is its identity and authentication platform.',
     links: [
       { label: 'The Ace Base', href: site.aceBase, external: true },
-      { label: 'AceID', href: site.aceId, external: true }
+      { label: 'AceID', href: site.aceId, external: true },
+      { label: 'AIDC', href: site.aceConsole, external: true }
     ]
   },
   {

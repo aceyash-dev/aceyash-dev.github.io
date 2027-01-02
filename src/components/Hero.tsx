@@ -21,7 +21,7 @@ export function Hero() {
   return (
     <ClickSpark
       className="hero-spark"
-      sparkColor={['#f07836', '#c95720', '#24221f']}
+      sparkColor={['#111111', '#111111', '#111111']}
       sparkSize={9}
       sparkRadius={26}
       sparkCount={8}
@@ -31,7 +31,7 @@ export function Hero() {
       <header className="hero" id="top">
         <div className="hero-crt" aria-hidden="true">
           <Dither
-            waveColor="#f07836"
+            waveColor="#111111"
             backgroundColor="transparent"
             ditherMode="bayer"
             pixelSize={3}
@@ -53,7 +53,7 @@ export function Hero() {
               I build
               <br />
               <em>
-                <ShinyText color="#c95720" shineColor="#fde2cc" speed={3} delay={1.5} shineWidth={60}>
+                <ShinyText color="#111111" shineColor="#eaeae4" speed={3} delay={1.5} shineWidth={60}>
                   software.
                 </ShinyText>
               </em>
@@ -103,7 +103,7 @@ export function Hero() {
                 height={460}
                 alt="White flame emblem — Ace Yash's personal mark for The Ace Base"
               />
-              <BorderBeam size={200} duration={12} colorFrom="#f07836" colorTo="#fde2cc" />
+              <BorderBeam size={200} duration={12} colorFrom="#111111" colorTo="#eaeae4" />
             </figure>
             <Glass className="portrait-card glisse-portrait-card">
               <b>The Ace Base</b>

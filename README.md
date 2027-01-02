@@ -29,11 +29,11 @@ Canonical URL: <https://ace.devs.surf/>
 ## Sections
 
 1. Hero — positioning, dual identity (developer + CEO of The Ace Base), portrait
-2. Selected work — asymmetric editorial grid (The Ace Base, AceID)
-3. The Ace Base — leadership panel (dark, full-bleed)
-4. Activity — latest public GitHub commits (same-origin `/api/commits` on Vercel; public GitHub search API fallback on Pages)
+2. Selected work — asymmetric editorial grid (The Ace Base, Ace ID, AIDC, Ace ID SDK & CLI)
+3. ID card — a pointer-reactive React Bits Profile Card plus the fast facts
+4. The Ace Base — leadership panel (dark, full-bleed)
 5. About — bio, fast facts, and a question-first FAQ (mirrored in JSON-LD/FAQPage)
-6. Skills — Web / Native / Tools & craft, Solar icons, no fabricated percentages
+6. Skills — Web / Systems & Mobile / Tools & craft, Solar icons, no fabricated percentages
 7. Contact — email-first with GitHub / Instagram / The Ace Base alternates
 
 ## Stack
@@ -42,22 +42,23 @@ Canonical URL: <https://ace.devs.surf/>
 - **Motion** for scroll-linked reveals and reduced-motion-aware transitions
 - **Lenis** for inertial scrolling on capable pointers
 - **React Bits** source-owned components: `BlurText`, `ClickSpark`, `Magnet`,
-  `RotatingText` (hero meta line), `ShinyText` (hero accent), `SpotlightCard`
-  (light theme, orange spotlight)
-- **Magic UI** components: `AnimatedList` (commit feed), `BlurFade`,
-  `BorderBeam`, `DotPattern`, `Marquee`, `NumberTicker`, `ScrollProgress`,
-  `Terminal`
-- **Bencho** block: `StackedBars` — the 14-day commit rhythm under Activity
-- **Libraries.dev** `thinking-orbs` (npm) — the commit feed loading state
+  `ProfileCard` (the ID card), `RotatingText` (hero meta line), `ShinyText`
+  (hero accent), `SpotlightCard`
+- **Magic UI** components: `BlurFade`, `BorderBeam`, `DotPattern`, `Marquee`,
+  `NumberTicker`, `ScrollProgress`, `Terminal`
 - **Vengeance UI** `LineHoverLink` — footer link hover lines
 - **Solar Icons** — Linear icons via `@solar-icons/react`
 - A single hand-written stylesheet (`src/styles/global.css`) — no CSS framework
+- **Design system: Ace ID** — the same tokens as `ace-id/public/css/tokens.css`
+  (`#f5f5f2` / `#111111`, 2px borders, square corners, stepped clip-path
+  notches, `steps()` motion) and Ace ID's pixel faces, Geist Pixel for body and
+  CS Asena Pixel for display, both self-hosted
 
 No Tailwind, no component-library runtime, no icon-font dependencies.
 
 These are registries, not runtime packages; the small pieces this site uses
-live in `src/components/vendor/reactbits/`, `magicui/`, `bencho/` and
-`vengeance/` with notices in [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md). The OriginKit registry
+live in `src/components/vendor/reactbits/`, `magicui/` and `vengeance/` with
+notices in [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md). The OriginKit registry
 (www.originkit.dev) was unreachable from the build environment, so no
 OriginKit code is bundled — see *OriginKit* in the notices for what was
 recreated from their documented patterns instead.
@@ -86,19 +87,17 @@ src/main.tsx                hydration (falls back to client render in dev)
 src/entry-server.tsx        SSR entry for the prerender step
 src/App.tsx                 page composition
 src/components/             sections and interaction components
-src/components/vendor/      source-owned React Bits components
+src/components/vendor/      source-owned vendor components
 src/styles/global.css       the entire design system
 src/data/site.ts            content model (projects, skills, FAQ, footer)
-src/lib/commits.ts          commit feed (same-origin API + public fallback)
 scripts/prerender.mjs       bakes static markup into dist/index.html
 public/                     favicon.svg (+ me.jpg, bg.jpg at repo root)
-api/commits.js              optional Vercel serverless commit endpoint
 ```
 
 ## SEO / GEO / AEO
 
 - Unique title, meta description, canonical, Open Graph, Twitter cards,
-  `theme-color #F7F4EC`, `lang="en"`, `robots` with `max-snippet:-1`.
+  `theme-color #f5f5f2`, `lang="en"`, `robots` with `max-snippet:-1`.
 - JSON-LD graph: `Person` (worksFor → `Organization`: The Ace Base),
   `WebSite`, `ProfilePage`, `SoftwareSourceCode`, `FAQPage` —
   all visible-content-matched.
@@ -127,13 +126,10 @@ The canonical URL remains:
 
 - <https://ace.devs.surf/>
 
-### Vercel (optional API host)
+### Vercel
 
-Vercel auto-detects the Vite framework and also runs `api/commits.js`, the
-authenticated commit feed declared in `vercel.json`. It is deliberately not
-canonical, so it is not indexed. On that host the app uses `/api/commits`; on
-GitHub Pages a 404 is expected and the app falls back to GitHub's public
-commit-search API. No credentials are exposed to the browser.
+Vercel auto-detects the Vite framework; there is no serverless function any
+more, so the site is fully static on both hosts.
 
 ## Contact
 

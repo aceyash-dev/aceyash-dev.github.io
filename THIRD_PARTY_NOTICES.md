@@ -9,8 +9,8 @@ Files in `src/components/vendor/reactbits/` are adapted from
 [React Bits](https://reactbits.dev/) by David Haz
 ([source repository](https://github.com/DavidHDev/react-bits)).
 
-Components used: `BlurText`, `ClickSpark`, `Magnet`, `RotatingText`,
-`ShinyText`, and `SpotlightCard`.
+Components used: `BlurText`, `ClickSpark`, `Magnet`, `ProfileCard`,
+`RotatingText`, `ShinyText`, and `SpotlightCard`.
 
 License: **MIT + Commons Clause License Condition v1.0**
 
@@ -44,18 +44,10 @@ License: **MIT + Commons Clause License Condition v1.0**
 Files in `src/components/vendor/magicui/` are adapted from
 [Magic UI](https://magicui.design/) ([source repository](https://github.com/magicuidesign/magicui)).
 
-Components used: `AnimatedList`, `BlurFade`, `BorderBeam`, `DotPattern`,
-`Marquee`, `NumberTicker`, `ScrollProgress`, and `Terminal`.
+Components used: `BlurFade`, `BorderBeam`, `DotPattern`, `Marquee`,
+`NumberTicker`, `ScrollProgress`, and `Terminal`.
 
 License: **MIT** — Copyright (c) Magic UI.
-
-## Bencho
-
-`src/components/vendor/bencho/StackedBars.tsx` and `StackedBars.css` are adapted
-from Bencho's [Stacked bars](https://bencho.dev/blocks/stacked-bars) block by
-Lorenzo Cabra ([source repository](https://github.com/cabralorenzo/bencho)).
-
-License: **MIT** — Copyright (c) 2026 Lorenzo Cabra.
 
 ## Vengeance UI
 
@@ -64,13 +56,6 @@ adapted from Vengeance UI's [Line Hover Link](https://www.vengenceui.com/compone
 by Ashutosh ([source repository](https://github.com/Ashutoshx11/VengeanceUI)).
 
 License: **MIT** — Copyright (c) 2025-2026 Ashutoshx7.
-
-## Libraries.dev
-
-The commit feed's loading indicator uses the [`thinking-orbs`](https://www.npmjs.com/package/thinking-orbs)
-npm package (Libraries.dev, https://libraries.dev/orbs), installed unmodified.
-
-License: **MIT** — Copyright (c) 2026 Jakub Antalik.
 
 ## OriginKit
 
@@ -104,6 +89,13 @@ GitHub and Instagram marks are inline SVGs in `src/components/icons.tsx`
 Runtime dependencies — React, ReactDOM, Motion, Lenis, `tslib`, and
 `@solar-icons/react` — remain under their respective package licenses, which
 are distributed with the installed packages in `node_modules`.
+
+## Fonts
+
+`public/fonts/GeistPixelVF.woff2` and `public/fonts/CsAsenaPixel-Regular.woff2`
+are the faces the Ace ID design system uses; the files are copied from the
+Ace ID repository (`ace-id/public/fonts/`) so the portfolio renders with the
+same type. The Ace Sans files this site used before are removed.
 
 ## Assets
 

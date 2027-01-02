@@ -17,7 +17,9 @@ const layoutClass: Record<string, string> = {
 const filterItems = [
   { value: 'all', label: 'All' },
   { value: 'ace-base', label: 'Studio' },
-  { value: 'ace-id', label: 'Identity' }
+  { value: 'ace-id', label: 'Identity' },
+  { value: 'aidc', label: 'Console' },
+  { value: 'ace-id-sdk', label: 'SDK' }
 ];
 
 const ecosystemNodes = [
@@ -168,11 +170,11 @@ export function ProjectGrid() {
             >
               <ImmersiveCard
                 className={`project ${filter === 'all' ? (layoutClass[project.id] ?? 'project--half') : 'project--featured'}`}
-                spotlightColor="rgba(240, 120, 54, 0.28)"
+                spotlightColor="rgba(17, 17, 17, 0.28)"
                 maxTilt={4.5}
               >
                 {project.featured || filter !== 'all' ? (
-                  <BorderBeam size={280} duration={11} colorFrom="#f07836" colorTo="#fde2cc" />
+                  <BorderBeam size={280} duration={11} colorFrom="#111111" colorTo="#eaeae4" />
                 ) : null}
                 <ProjectBody project={project} index={index} />
               </ImmersiveCard>

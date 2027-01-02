@@ -15,11 +15,11 @@ export function LeadershipSection() {
     <section className="section" id="ace-base" aria-labelledby="ace-base-title" style={{ borderTop: 'none', paddingTop: 0 }}>
       <div className="container">
         <div className="leadership">
-          <BorderBeam size={320} duration={14} colorFrom="#f07836" colorTo="#ffb286" />
+          <BorderBeam size={320} duration={14} colorFrom="#111111" colorTo="#c8c8c2" />
           <div className="leadership__bg leadership__dither" aria-hidden="true">
             <Dither
-              waveColor="#f07836"
-              backgroundColor="#24221f"
+              waveColor="#111111"
+              backgroundColor="#111111"
               ditherMode="bayer"
               pixelSize={3}
               waveSpeed={0.03}
@@ -30,7 +30,7 @@ export function LeadershipSection() {
             />
           </div>
           <div className="leadership__inner">
-            <p className="eyebrow"><b style={{ color: '#ffb286' }}>03</b> — Leadership</p>
+            <p className="eyebrow"><b style={{ color: '#c8c8c2' }}>03</b> — Leadership</p>
 
             <h2 id="ace-base-title">
               The company behind <em>the work.</em>

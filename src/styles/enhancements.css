@@ -5,7 +5,7 @@
   left: 0;
   right: 0;
   height: 3px;
-  background: linear-gradient(90deg, var(--orange-deep), var(--orange), #fde2cc);
+  background: linear-gradient(90deg, var(--orange-deep), var(--orange), #eaeae4);
   transform-origin: 0% 50%;
   z-index: 90;
   pointer-events: none;
@@ -23,9 +23,9 @@
   align-items: center;
   gap: 0.45rem;
   padding: 0.3rem 0.78rem;
-  border-radius: 999px;
+  border-radius: 0;
   background: color-mix(in srgb, var(--paper) 88%, transparent);
-  border: 1px solid var(--line-strong);
+  border: 2px solid var(--line-strong);
   font-size: 0.76rem;
   font-weight: 650;
   letter-spacing: 0.04em;
@@ -35,7 +35,7 @@
 .site-page-pill__dot {
   width: 0.42rem;
   height: 0.42rem;
-  border-radius: 999px;
+  border-radius: 0;
   background: var(--orange);
 }
 
@@ -65,11 +65,11 @@
 
 /* --- 4-Tab Glisse Liquid Glass Bottom Dock --- */
 .glisse-dock {
-  border-radius: 999px;
+  border-radius: 0;
   padding: 0.38rem;
   background: color-mix(in srgb, var(--paper) 78%, transparent);
-  border: 1px solid color-mix(in srgb, var(--line-strong) 85%, white);
-  box-shadow: 0 18px 42px -18px rgba(36, 34, 31, 0.28);
+  border: 2px solid color-mix(in srgb, var(--line-strong) 85%, white);
+  box-shadow: 0 18px 42px -18px rgba(17, 17, 17, 0.28);
   --lg-accent: var(--orange);
 }
 .glisse-dock__list {
@@ -87,7 +87,7 @@
   min-width: 2.75rem;
   padding: 0 0.75rem;
   border: none;
-  border-radius: 999px;
+  border-radius: 0;
   background: transparent;
   color: var(--muted);
   font-size: 0.84rem;
@@ -104,9 +104,9 @@
 .glisse-dock__pill {
   position: absolute;
   inset: 0;
-  border-radius: 999px;
+  border-radius: 0;
   background: linear-gradient(135deg, var(--orange-deep), var(--orange));
-  box-shadow: 0 6px 18px -6px rgba(240, 120, 54, 0.65);
+  box-shadow: 0 6px 18px -6px rgba(17, 17, 17, 0.65);
   z-index: 0;
 }
 .glisse-dock__icon,
@@ -134,7 +134,7 @@
 .immersive-card[data-hover="true"] {
   border-color: color-mix(in srgb, var(--orange) 65%, var(--line));
   box-shadow:
-    0 28px 60px -28px rgba(36, 34, 31, 0.36),
+    0 28px 60px -28px rgba(17, 17, 17, 0.36),
     0 0 0 1px color-mix(in srgb, var(--orange) 22%, transparent);
 }
 .immersive-card__glow {
@@ -145,7 +145,7 @@
   opacity: 0;
   background: radial-gradient(
     420px circle at var(--ic-x, 50%) var(--ic-y, 50%),
-    var(--ic-spot, rgba(240, 120, 54, 0.24)),
+    var(--ic-spot, rgba(17, 17, 17, 0.24)),
     transparent 65%
   );
   transition: opacity 0.28s var(--ease);
@@ -182,8 +182,8 @@
   display: inline-block;
   width: 0.5rem;
   height: 0.5rem;
-  border-radius: 999px;
-  background: #22c55e;
+  border-radius: 0;
+  background: #176b3a;
   box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
   margin-right: 0.45rem;
   vertical-align: middle;
@@ -199,7 +199,7 @@
   gap: 0.75rem;
   margin-top: 1.5rem;
   padding-top: 1.25rem;
-  border-top: 1px solid var(--line);
+  border-top: 2px solid var(--line);
   max-width: 30rem;
 }
 .hero-metric {
@@ -221,7 +221,7 @@
   color: var(--muted);
 }
 .glisse-portrait-card {
-  border-radius: 1rem;
+  border-radius: 0;
   padding: 0.7rem 0.95rem;
 }
 .glisse-filter-row {
@@ -242,8 +242,8 @@
 /* --- MagicUI Marquee, BorderBeam, DotPattern & Terminal --- */
 .magic-marquee-shell {
   position: relative;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
+  border-top: 2px solid var(--line);
+  border-bottom: 2px solid var(--line);
   background: var(--milk-2);
   padding: 0.95rem 0;
   overflow: hidden;
@@ -280,9 +280,9 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0.38rem 0.95rem;
-  border-radius: 999px;
+  border-radius: 0;
   background: var(--paper);
-  border: 1px solid var(--line-strong);
+  border: 2px solid var(--line-strong);
   font-size: 0.84rem;
   font-weight: 600;
   color: var(--ink-soft);
@@ -292,7 +292,7 @@
   content: '';
   width: 0.42rem;
   height: 0.42rem;
-  border-radius: 999px;
+  border-radius: 0;
   background: var(--orange);
   flex: none;
 }
@@ -305,8 +305,8 @@
   background: conic-gradient(
     from var(--beam-angle, 0deg),
     transparent 0deg 280deg,
-    var(--beam-from, #f07836) 320deg,
-    var(--beam-to, #fde2cc) 360deg
+    var(--beam-from, #111111) 320deg,
+    var(--beam-to, #eaeae4) 360deg
   );
   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
@@ -349,8 +349,8 @@
 }
 .project-bento-visual {
   margin-top: 1.25rem;
-  border-radius: 1rem;
-  border: 1px solid var(--line);
+  border-radius: 0;
+  border: 2px solid var(--line);
   background: var(--milk);
   padding: 1rem;
 }
@@ -368,9 +368,9 @@
   flex-direction: column;
   gap: 0.2rem;
   padding: 0.7rem 0.85rem;
-  border-radius: 0.75rem;
+  border-radius: 0;
   background: var(--paper);
-  border: 1px solid var(--line-strong);
+  border: 2px solid var(--line-strong);
   text-decoration: none;
   transition: border-color 0.2s var(--ease), transform 0.2s var(--ease);
 }
@@ -391,10 +391,10 @@
   color: var(--muted);
 }
 .magic-terminal {
-  border-radius: 0.9rem;
-  background: #1c1a17;
-  color: #f7f4ec;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0;
+  background: #121210;
+  color: #f5f5f2;
+  border: 2px solid rgba(255, 255, 255, 0.08);
   overflow: hidden;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 0.76rem;
@@ -406,7 +406,7 @@
   justify-content: space-between;
   padding: 0.5rem 0.8rem;
   background: rgba(255, 255, 255, 0.04);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.06);
 }
 .magic-terminal__dots {
   display: flex;
@@ -415,13 +415,13 @@
 .magic-terminal__dots span {
   width: 0.5rem;
   height: 0.5rem;
-  border-radius: 999px;
+  border-radius: 0;
   background: rgba(247, 244, 236, 0.25);
 }
-.magic-terminal__dots span:first-child { background: #f07836; }
+.magic-terminal__dots span:first-child { background: #111111; }
 .magic-terminal__title {
   font-size: 0.68rem;
-  color: #b8b2a6;
+  color: #b0b0a8;
   letter-spacing: 0.04em;
   padding-right: 2rem;
 }
@@ -437,9 +437,9 @@
   word-break: break-word;
 }
 .magic-terminal__prompt { color: var(--orange); font-weight: 700; }
-.magic-terminal__check { color: #4ade80; font-weight: 700; }
-.magic-terminal__line--out { color: #b8b2a6; }
-.magic-terminal__line--success { color: #f7f4ec; }
+.magic-terminal__check { color: #176b3a; font-weight: 700; }
+.magic-terminal__line--out { color: #b0b0a8; }
+.magic-terminal__line--success { color: #f5f5f2; }
 .terminal-copy-float {
   position: absolute;
   top: 0.32rem;
@@ -453,15 +453,15 @@
   place-items: center;
   width: 1.85rem;
   height: 1.85rem;
-  border-radius: 0.5rem;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 0;
+  border: 2px solid rgba(255, 255, 255, 0.14);
   background: rgba(255, 255, 255, 0.08);
-  color: #f7f4ec;
+  color: #f5f5f2;
   transition: border-color 0.2s var(--ease), background 0.2s var(--ease);
 }
 .animate-copy-btn:hover {
   border-color: var(--orange);
-  background: rgba(240, 120, 54, 0.2);
+  background: rgba(17, 17, 17, 0.2);
 }
 .animate-copy-btn__icon {
   display: inline-flex;
@@ -469,13 +469,13 @@
   justify-content: center;
 }
 .animate-copy-btn__icon--ok {
-  color: #4ade80;
+  color: #176b3a;
 }
 .animate-copy-btn--lg {
   width: 3.1rem;
   height: 3.1rem;
-  border-radius: 999px;
-  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  border: 2px solid var(--line-strong);
   background: var(--paper);
   color: var(--ink);
 }
@@ -499,9 +499,9 @@
   flex-wrap: wrap;
   gap: 0.35rem;
   padding: 0.3rem;
-  border-radius: 999px;
+  border-radius: 0;
   background: var(--milk-2);
-  border: 1px solid var(--line-strong);
+  border: 2px solid var(--line-strong);
   align-self: flex-start;
 }
 .animate-tabs__trigger {
@@ -509,7 +509,7 @@
   border: none;
   background: transparent;
   padding: 0.45rem 0.95rem;
-  border-radius: 999px;
+  border-radius: 0;
   font-size: 0.84rem;
   font-weight: 600;
   color: var(--muted);
@@ -521,10 +521,10 @@
 .animate-tabs__pill {
   position: absolute;
   inset: 0;
-  border-radius: 999px;
+  border-radius: 0;
   background: var(--paper);
-  border: 1px solid var(--line);
-  box-shadow: 0 2px 8px -2px rgba(36, 34, 31, 0.12);
+  border: 2px solid var(--line);
+  box-shadow: 0 2px 8px -2px rgba(17, 17, 17, 0.12);
   z-index: 0;
 }
 .animate-tabs__label {
@@ -539,8 +539,8 @@
 .skills-grid .skill-group {
   height: 100%;
   background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
+  border: 2px solid var(--line);
+  border-radius: 0;
   padding: clamp(1.4rem, 2.4vw, 1.9rem);
 }
 @media (prefers-reduced-motion: reduce) {

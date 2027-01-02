@@ -12,6 +12,13 @@ This page is kept consistent with the portfolio, llms.txt, and JSON-LD.
 - **Tailwind CSS** — utility-first styling
 - **Vite** — development and production builds
 
+## Systems
+- **Go** — OIDC providers and HTTP APIs
+- **Rust** — CLI tooling
+- **Node.js** — tooling and serverless functions
+- **PostgreSQL / Supabase** — relational data and row-level security
+- **Cloudflare Workers** — edge relays and small services
+
 ## Native
 - **Android SDK** — native Android applications
 
@@ -20,6 +27,7 @@ This page is kept consistent with the portfolio, llms.txt, and JSON-LD.
 - **VS Code** — editing, debugging, extensions
 - **Postman** — API testing and documentation
 - **Figma** — design, prototyping, design systems
+- **Vitest / Playwright** — unit and end-to-end tests
 
 ## How he works
 - Interfaces that are fast, quiet, and considered
@@ -28,6 +36,6 @@ This page is kept consistent with the portfolio, llms.txt, and JSON-LD.
 - Static, prerendered delivery where possible
 
 ## Current focus
-- Building The Ace Base and its public products
+- Building The Ace Base and its public products: Ace ID, AIDC, the Ace ID SDK and CLI
 - Native Android work
 - Deliberate, accessible interface craft

@@ -20,7 +20,6 @@
     "motion": "^12.23.12",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "thinking-orbs": "^0.3.2",
     "tslib": "^2.9.1"
   },
   "devDependencies": {

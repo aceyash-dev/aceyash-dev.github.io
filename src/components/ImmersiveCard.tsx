@@ -14,7 +14,7 @@ type ImmersiveCardProps = {
 export function ImmersiveCard({
   children,
   className = '',
-  spotlightColor = 'rgba(240, 120, 54, 0.24)',
+  spotlightColor = 'rgba(17, 17, 17, 0.24)',
   maxTilt = 5
 }: ImmersiveCardProps) {
   const ref = useRef<HTMLDivElement | null>(null);

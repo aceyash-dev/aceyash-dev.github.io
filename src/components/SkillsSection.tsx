@@ -22,7 +22,7 @@ function GroupCard({ group, index }: { group: SkillGroup; index: number }) {
     <BlurFade delay={index * 0.06} yOffset={12}>
       <ImmersiveCard
         className="skill-group"
-        spotlightColor="rgba(240, 120, 54, 0.22)"
+        spotlightColor="rgba(17, 17, 17, 0.22)"
         maxTilt={5}
       >
         <div className="skill-group__head">
