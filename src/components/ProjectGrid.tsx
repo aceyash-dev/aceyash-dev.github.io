@@ -11,21 +11,18 @@ import { projects, site, type Project } from '../data/site';
 
 const layoutClass: Record<string, string> = {
   'ace-base': 'project--featured',
-  'ace-id': 'project--half',
-  typace: 'project--half'
+  'ace-id': 'project--half'
 };
 
 const filterItems = [
   { value: 'all', label: 'All' },
   { value: 'ace-base', label: 'Studio' },
-  { value: 'ace-id', label: 'Identity' },
-  { value: 'typace', label: 'Typography' }
+  { value: 'ace-id', label: 'Identity' }
 ];
 
 const ecosystemNodes = [
   { name: 'AceID', meta: 'OIDC & Passkeys', href: site.aceId },
   { name: 'AIDC', meta: 'Developer Console', href: site.aceConsole },
-  { name: 'Typace', meta: 'Font Organizer', href: site.typace },
   { name: 'Docs', meta: 'Technical Guides', href: site.docs }
 ];
 
@@ -68,22 +65,6 @@ function ProjectVisual({ id }: { id: string }) {
             { type: 'success', text: 'identity.ace-base.cc ready' }
           ]}
         />
-      </div>
-    );
-  }
-
-  if (id === 'typace') {
-    return (
-      <div className="project-bento-visual" style={{ padding: 0, border: 'none', background: 'transparent' }}>
-        <div className="type-specimen">
-          <span className="type-specimen__glyph">
-            Aa <em>Bb</em> Cc
-          </span>
-          <div className="type-specimen__meta">
-            <b>Editorial Specimen</b>
-            <span>Serif · Sans · Mono</span>
-          </div>
-        </div>
       </div>
     );
   }

@@ -28,6 +28,6 @@ This page is kept consistent with the portfolio, llms.txt, and JSON-LD.
 - Static, prerendered delivery where possible
 
 ## Current focus
-- Building The Ace Base and its public products (Typace)
+- Building The Ace Base and its public products
 - Native Android work
 - Deliberate, accessible interface craft

@@ -72,7 +72,6 @@ export const site = {
   aceId: 'https://identity.ace-base.cc/',
   aceConsole: 'https://console.ace-base.cc/',
   docs: 'https://docs.ace-base.cc/',
-  typace: 'https://typace.ace-base.cc/',
   canonical: 'https://ace.devs.surf/',
   portfolioRepo: 'https://github.com/aceyash-dev/aceyash-dev.github.io'
 } as const;
@@ -91,9 +90,9 @@ export const projects: Project[] = [
     category: 'Technology company',
     tagline: 'Independent technology company founded by Ace Yash.',
     description:
-      'The Ace Base builds web applications, identity infrastructure, typography tools, and developer software.',
+      'The Ace Base builds web applications, identity infrastructure, and developer software.',
     role: 'Founder & CEO',
-    stack: ['Web applications', 'Identity', 'Typography', 'Developer tools'],
+    stack: ['Web applications', 'Identity', 'Developer tools'],
     href: site.aceBase,
     external: true,
     featured: true,
@@ -118,23 +117,6 @@ export const projects: Project[] = [
       { label: 'Console', href: site.aceConsole, external: true }
     ]
   },
-  {
-    id: 'typace',
-    name: 'Typace',
-    category: 'Typography tool',
-    tagline: 'Typography, beautifully organized.',
-    description:
-      'Typography organizer and font discovery tool developed within The Ace Base ecosystem. The application code is open source (MIT); the font files are not, and each keeps its own licence.',
-    role: 'Designer & developer',
-    stack: ['JavaScript', 'React', 'Typography'],
-    href: site.typace,
-    external: true,
-    links: [
-      { label: 'typace.ace-base.cc', href: site.typace, external: true },
-      { label: 'GitHub', href: 'https://github.com/aceyash-dev/Typace', external: true }
-    ]
-  },
-
 ];
 
 export const profileFacts: ProfileFact[] = [
@@ -223,11 +205,10 @@ export const faqs: FaqItem[] = [
     id: 'what-is-the-ace-base',
     question: 'What is The Ace Base?',
     answer:
-      'The Ace Base builds software and digital infrastructure across web applications, typography, developer tools, and user interfaces. Its public footprint includes the documentation site at docs.ace-base.cc and Typace, the typography organizer at typace.ace-base.cc.',
+      'The Ace Base builds software and digital infrastructure across web applications, identity, developer tools, and user interfaces. Its public footprint includes the documentation site at docs.ace-base.cc.',
     links: [
       { label: 'The Ace Base', href: site.aceBase, external: true },
-      { label: 'Documentation', href: site.docs, external: true },
-      { label: 'Typace', href: site.typace, external: true }
+      { label: 'Documentation', href: site.docs, external: true }
     ]
   },
   {
@@ -240,11 +221,10 @@ export const faqs: FaqItem[] = [
     id: 'projects',
     question: 'What projects has Ace Yash developed?',
     answer:
-      'Public work includes The Ace Base, AceID, and Typace. The Ace Base is his independent technology company; Typace is its typography organizer.',
+      'Public work includes The Ace Base and AceID. The Ace Base is his independent technology company; AceID is its identity and authentication platform.',
     links: [
       { label: 'The Ace Base', href: site.aceBase, external: true },
-      { label: 'AceID', href: site.aceId, external: true },
-      { label: 'Typace', href: site.typace, external: true }
+      { label: 'AceID', href: site.aceId, external: true }
     ]
   },
   {

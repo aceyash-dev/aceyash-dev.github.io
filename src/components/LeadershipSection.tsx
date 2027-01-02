@@ -4,7 +4,6 @@ import { ArrowRightUpIcon } from '@solar-icons/react/linear/arrow-right-up';
 import { Buildings3Icon } from '@solar-icons/react/linear/buildings-3';
 import { GlobalIcon } from '@solar-icons/react/linear/global';
 import { DocumentTextIcon } from '@solar-icons/react/linear/document-text';
-import { TextBoldIcon } from '@solar-icons/react/linear/text-bold';
 import { site } from '../data/site';
 
 /**
@@ -38,8 +37,8 @@ export function LeadershipSection() {
             </h2>
 
             <p>
-              The Ace Base is an independent technology company founded by Ace Yash. It builds web applications,
-              typography tools, and developer software. Ace Yash leads product and engineering.
+              The Ace Base is an independent technology company founded by Ace Yash. It builds web applications
+              and developer software. Ace Yash leads product and engineering.
             </p>
 
             <div className="leadership__links">
@@ -51,11 +50,6 @@ export function LeadershipSection() {
               <a className="btn btn--on-dark" href={site.docs} target="_blank" rel="noopener noreferrer">
                 <DocumentTextIcon size={17} aria-hidden="true" />
                 Documentation
-                <ArrowRightUpIcon size={15} aria-hidden="true" />
-              </a>
-              <a className="btn btn--on-dark" href={site.typace} target="_blank" rel="noopener noreferrer">
-                <TextBoldIcon size={17} aria-hidden="true" />
-                Typace
                 <ArrowRightUpIcon size={15} aria-hidden="true" />
               </a>
             </div>

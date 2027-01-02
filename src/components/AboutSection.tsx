@@ -44,7 +44,7 @@ export function AboutSection() {
               native Android software. I lead product and engineering at The Ace Base.
             </p>
             <p style={{ fontSize: 'var(--step-0)', color: 'var(--ink-soft)' }}>
-              Public work includes The Ace Base and Typace, its typography organizer.
+              Public work includes The Ace Base and AceID, its identity platform.
             </p>
 
             <dl className="about-facts">

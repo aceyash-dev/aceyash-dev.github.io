@@ -531,40 +531,6 @@
   position: relative;
   z-index: 1;
 }
-.type-specimen {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.9rem 1rem;
-  border-radius: 0.9rem;
-  background: var(--milk);
-  border: 1px solid var(--line-strong);
-}
-.type-specimen__glyph {
-  font-family: var(--font-display);
-  font-size: 2.3rem;
-  line-height: 1;
-  color: var(--ink);
-  letter-spacing: -0.03em;
-}
-.type-specimen__glyph em {
-  color: var(--orange-deep);
-  font-style: italic;
-}
-.type-specimen__meta {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 0.15rem;
-  font-size: 0.72rem;
-  color: var(--muted);
-  text-align: right;
-}
-.type-specimen__meta b {
-  color: var(--ink);
-  font-weight: 650;
-}
 @media (min-width: 62rem) {
   .skills-grid--three {
     grid-template-columns: repeat(3, 1fr);

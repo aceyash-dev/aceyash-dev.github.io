@@ -75,7 +75,7 @@ for (const file of ['llms.txt', 'llms-full.txt', 'robots.txt', 'sitemap.xml', 'f
 }
 
 check('retired widgets directory is absent', !existsSync(dist('widgets/index.html')));
-check('retired project references absent', !['AceMail', 'Browser widgets', '/widgets/'].some((term) => html.includes(term)));
+check('retired project references absent', !['AceMail', 'Browser widgets', '/widgets/', 'Typace', 'typace'].some((term) => html.includes(term)));
 
 // 6. Sitemap + robots content
 const sitemap = existsSync(dist('sitemap.xml')) ? readFileSync(dist('sitemap.xml'), 'utf8') : '';
@@ -88,7 +88,7 @@ check('robots.txt allows crawling', /User-agent: \*\s*\nAllow: \//.test(robots))
 
 for (const file of ['llms.txt', 'llms-full.txt']) {
   const content = existsSync(dist(file)) ? readFileSync(dist(file), 'utf8') : '';
-  check(`${file} excludes retired projects`, !['AceMail', 'Browser widgets', '/widgets/'].some((term) => content.includes(term)));
+  check(`${file} excludes retired projects`, !['AceMail', 'Browser widgets', '/widgets/', 'Typace', 'typace'].some((term) => content.includes(term)));
 }
 
 // 7. No leaked local URLs or secrets

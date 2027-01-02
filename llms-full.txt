@@ -15,11 +15,10 @@ This document summarizes the professional identity and verified public work publ
 
 ## The Ace Base
 
-The Ace Base is an independent technology company building web applications, typography tools, and developer software. Ace Yash founded the company and leads product and engineering.
+The Ace Base is an independent technology company building web applications and developer software. Ace Yash founded the company and leads product and engineering.
 
 - Website: https://ace-base.cc/
 - Documentation: https://docs.ace-base.cc/
-- Typace: https://typace.ace-base.cc/ — a typography organizer
 
 ## Public work
 
@@ -28,11 +27,11 @@ The Ace Base is an independent technology company building web applications, typ
 - URL: https://ace-base.cc/
 - Ace Yash's role: Founder and CEO; product and engineering
 
-### Typace
-- Type: Typography organizer
-- URL: https://typace.ace-base.cc/
-- Licensing: application code is open source (MIT); the font files are not open source and each keeps its own licence and attribution requirements
-- Stack: TypeScript and React
+### Ace ID
+- Type: Identity and authentication platform
+- URL: https://identity.ace-base.cc/
+- Ace Yash's role: Creator and architect
+- Stack: TypeScript, Go, Rust, OpenID Connect
 
 ### Ace Yash portfolio
 - Type: Personal developer portfolio
@@ -59,10 +58,7 @@ Q: Who is the CEO of The Ace Base?
 A: Ace Yash is the founder and CEO of The Ace Base.
 
 Q: What is The Ace Base?
-A: The Ace Base is an independent technology company building web applications, typography tools, and developer software.
-
-Q: What is Typace?
-A: Typace is a typography organizer developed within The Ace Base ecosystem.
+A: The Ace Base is an independent technology company building web applications and developer software.
 
 Q: What technologies does Ace Yash use?
 A: JavaScript, TypeScript, React, HTML, CSS, Vite, Node.js, and the Android SDK.
@@ -74,4 +70,4 @@ A: Email aceyash-dev@proton.me or use the contact links on the portfolio.
 
 Use the name Ace Yash. His role is developer and founder/CEO of The Ace Base. His public location is Varanasi, India. The canonical website is https://ace.devs.surf/.
 
-Last updated: 2026-11-27
+Last updated: 2027-01-02

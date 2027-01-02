@@ -29,7 +29,7 @@ Canonical URL: <https://ace.devs.surf/>
 ## Sections
 
 1. Hero — positioning, dual identity (developer + CEO of The Ace Base), portrait
-2. Selected work — asymmetric editorial grid (The Ace Base, Typace)
+2. Selected work — asymmetric editorial grid (The Ace Base, AceID)
 3. The Ace Base — leadership panel (dark, full-bleed)
 4. Activity — latest public GitHub commits (same-origin `/api/commits` on Vercel; public GitHub search API fallback on Pages)
 5. About — bio, fast facts, and a question-first FAQ (mirrored in JSON-LD/FAQPage)
