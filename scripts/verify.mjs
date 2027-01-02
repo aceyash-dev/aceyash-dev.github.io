@@ -62,7 +62,7 @@ if (person && org) {
   check('Person sameAs verified profiles', ['https://github.com/aceyash-dev', 'https://www.instagram.com/yash.tgz/', 'https://ace-base.cc/'].every((s) => person.sameAs?.includes(s)));
 }
 const faq = graph.find((n) => n['@type'] === 'FAQPage');
-check('FAQPage has 7 questions', faq?.mainEntity?.length === 7);
+check('FAQPage has 9 questions', faq?.mainEntity?.length === 9);
 if (faq) {
   for (const q of faq.mainEntity) {
     check(`visible FAQ question: "${q.name}"`, html.includes(q.name));

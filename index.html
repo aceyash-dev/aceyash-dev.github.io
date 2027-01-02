@@ -28,10 +28,11 @@
       property="og:description"
       content="Developer and founder of The Ace Base in Ramnagar, Varanasi, India. Explore his web projects, Android software and technical work."
     />
-    <meta property="og:image" content="https://ace.devs.surf/me.jpg" />
-    <meta property="og:image:width" content="460" />
-    <meta property="og:image:height" content="460" />
-    <meta property="og:image:alt" content="Ace Yash personal mark" />
+    <meta property="og:image" content="https://ace.devs.surf/og.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Ace Yash — Developer and Founder &amp; CEO of The Ace Base" />
     <meta property="profile:first_name" content="Ace" />
     <meta property="profile:last_name" content="Yash" />
 
@@ -42,8 +43,8 @@
       name="twitter:description"
       content="Developer and founder of The Ace Base in Ramnagar, Varanasi, India. Explore his web projects, Android software and technical work."
     />
-    <meta name="twitter:image" content="https://ace.devs.surf/me.jpg" />
-    <meta name="twitter:image:alt" content="Ace Yash personal mark" />
+    <meta name="twitter:image" content="https://ace.devs.surf/og.png" />
+    <meta name="twitter:image:alt" content="Ace Yash — Developer and Founder &amp; CEO of The Ace Base" />
 
     <!-- Fonts: Geist Pixel (body) + CS Asena Pixel (display), self-hosted like Ace ID -->
     <link rel="preload" href="/fonts/GeistPixelVF.woff2" as="font" type="font/woff2" crossorigin />
@@ -64,9 +65,26 @@
             "jobTitle": "Developer",
             "description": "Ace Yash is a developer based in Ramnagar, Varanasi, India, and the founder and CEO of The Ace Base. He builds web applications and native Android software.",
             "email": "mailto:aceyash-dev@proton.me",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Ramnagar, Varanasi",
+              "addressRegion": "Uttar Pradesh",
+              "addressCountry": "IN"
+            },
             "homeLocation": {
               "@type": "Place",
-              "name": "Ramnagar, Varanasi, India"
+              "name": "Ramnagar, Varanasi, Uttar Pradesh, India",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Ramnagar, Varanasi",
+                "addressRegion": "Uttar Pradesh",
+                "addressCountry": "IN"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 25.2854,
+                "longitude": 83.0257
+              }
             },
             "worksFor": {
               "@id": "https://ace-base.cc/#organization"
@@ -79,6 +97,11 @@
               "CSS3",
               "Tailwind CSS",
               "Node.js",
+              "Go",
+              "Rust",
+              "PostgreSQL",
+              "Cloudflare Workers",
+              "OpenID Connect",
               "Android development",
               "Typography",
               "User interfaces",
@@ -97,7 +120,8 @@
             "name": "The Ace Base",
             "alternateName": "Ace Base",
             "url": "https://ace-base.cc/",
-            "description": "The Ace Base is an independent technology company building web applications and developer software.",
+            "description": "The Ace Base is an independent technology group building software, identity services, developer tools and web experiences.",
+            "foundingDate": "2025-07-31",
             "founder": {
               "@id": "https://ace.devs.surf/#person"
             },
@@ -122,6 +146,7 @@
             "@id": "https://ace.devs.surf/#profilepage",
             "url": "https://ace.devs.surf/",
             "name": "Ace Yash — Developer & CEO of The Ace Base",
+            "dateModified": "2027-01-02",
             "inLanguage": "en",
             "isPartOf": {
               "@id": "https://ace.devs.surf/#website"
@@ -145,6 +170,73 @@
             "author": {
               "@id": "https://ace.devs.surf/#person"
             }
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://ace.devs.surf/#projects",
+            "name": "Selected work by Ace Yash",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "Organization",
+                  "name": "The Ace Base",
+                  "url": "https://ace-base.cc/",
+                  "description": "Independent technology group building software, identity services, developer tools and web experiences."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "Ace ID",
+                  "url": "https://identity.ace-base.cc/",
+                  "applicationCategory": "Identity service",
+                  "operatingSystem": "Web",
+                  "description": "Identity service and OpenID Connect provider with passkeys, magic links, authenticator codes, trusted browsers, sessions and webhooks."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "AIDC",
+                  "url": "https://console.ace-base.cc/",
+                  "applicationCategory": "Developer console",
+                  "operatingSystem": "Web",
+                  "description": "Ace Identity Developer Console for registering Ace ID apps and managing OAuth 2.0 and OpenID Connect clients, redirect URLs, credentials and activity."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "Ace ID SDK",
+                  "url": "https://docs.ace-base.cc/projects/ace-id-sdk",
+                  "applicationCategory": "Developer tools",
+                  "operatingSystem": "Web, Android, iOS",
+                  "softwareVersion": "0.2.7",
+                  "description": "Client libraries for JavaScript, React, server apps, Python, Go, Rust, Dart, Flutter, PHP, Android and iOS."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "Ace ID CLI",
+                  "url": "https://docs.ace-base.cc/projects/aid-cli",
+                  "applicationCategory": "Developer tools",
+                  "operatingSystem": "Linux, macOS, Windows, Android",
+                  "softwareVersion": "2.2.2",
+                  "description": "The aid command-line tool: one static binary to sign in, manage Ace ID apps and OAuth clients and connect a local project."
+                }
+              }
+            ]
           },
           {
             "@type": "FAQPage",
@@ -200,10 +292,26 @@
               },
               {
                 "@type": "Question",
+                "name": "Where is Ace Yash based?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ace Yash is based in Ramnagar, Varanasi, Uttar Pradesh, India — about 25.2854° N, 83.0257° E — and works remotely with people anywhere."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is Ace ID?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ace ID is The Ace Base identity service and OpenID Connect provider at identity.ace-base.cc. It handles email and password, magic link and social sign-in, passkeys, authenticator codes, trusted browsers, sessions, public profiles, webhooks and ID recovery."
+                }
+              },
+              {
+                "@type": "Question",
                 "name": "How can someone contact Ace Yash?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "The most direct route is email at aceyash-dev@proton.me. He is also reachable as @aceyash-dev on GitHub, @yash.tgz on Instagram and intridium@yash.tgz on Intridium. For anything related to The Ace Base, ace-base.cc is the canonical starting point."
+                  "text": "The most direct route is email at aceyash-dev@proton.me. He is also reachable as @aceyash-dev on GitHub, yash.tgz on Instagram and Intridium. For anything related to The Ace Base, ace-base.cc is the canonical starting point."
                 }
               }
             ]

@@ -11,7 +11,7 @@
 - Email: aceyash-dev@proton.me
 - GitHub: https://github.com/aceyash-dev
 - Instagram: https://www.instagram.com/yash.tgz/
-- Intridium: https://intridium.com/ (intridium@yash.tgz)
+- Intridium: https://intridium.com/ (yash.tgz)
 
 ## The Ace Base
 
@@ -44,8 +44,14 @@ A: He builds web applications and native Android software, and leads product and
 Q: What is The Ace Base?
 A: The Ace Base is an independent technology group building software, identity services, developer tools and web experiences.
 
+Q: Where is Ace Yash based?
+A: Ramnagar, Varanasi, Uttar Pradesh, India (about 25.2854° N, 83.0257° E).
+
+Q: What is Ace ID?
+A: The Ace Base identity service and OpenID Connect provider at identity.ace-base.cc — email and password, magic link and social sign-in, passkeys, authenticator codes, trusted browsers, sessions, public profiles, webhooks and ID recovery.
+
 Q: How can I contact Ace Yash?
-A: Email aceyash-dev@proton.me, or reach him as @aceyash-dev on GitHub, @yash.tgz on Instagram and intridium@yash.tgz on Intridium.
+A: Email aceyash-dev@proton.me, or reach him as @aceyash-dev on GitHub, yash.tgz on Instagram and Intridium.
 
 ## Machine-readable resources
 

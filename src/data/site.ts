@@ -69,9 +69,9 @@ export const site = {
   email: 'aceyash-dev@proton.me',
   github: 'https://github.com/aceyash-dev',
   instagram: 'https://www.instagram.com/yash.tgz/',
-  instagramHandle: '@yash.tgz',
+  instagramHandle: 'yash.tgz',
   intridium: 'https://intridium.com/',
-  intridiumHandle: 'intridium@yash.tgz',
+  intridiumHandle: 'yash.tgz',
   aceBase: 'https://ace-base.cc/',
   aceId: 'https://identity.ace-base.cc/',
   aceConsole: 'https://console.ace-base.cc/',
@@ -303,10 +303,22 @@ export const faqs: FaqItem[] = [
     ]
   },
   {
+    id: 'where-based',
+    question: 'Where is Ace Yash based?',
+    answer:
+      'Ace Yash is based in Ramnagar, Varanasi, Uttar Pradesh, India — about 25.2854° N, 83.0257° E — and works remotely with people anywhere.'
+  },
+  {
+    id: 'what-is-ace-id',
+    question: 'What is Ace ID?',
+    answer:
+      'Ace ID is The Ace Base identity service and OpenID Connect provider at identity.ace-base.cc. It handles email and password, magic link and social sign-in, passkeys, authenticator codes, trusted browsers, sessions, public profiles, webhooks and ID recovery.'
+  },
+  {
     id: 'contact',
     question: 'How can someone contact Ace Yash?',
     answer:
-      'The most direct route is email at aceyash-dev@proton.me. He is also reachable as @aceyash-dev on GitHub, @yash.tgz on Instagram and intridium@yash.tgz on Intridium. For anything related to The Ace Base, ace-base.cc is the canonical starting point.',
+      'The most direct route is email at aceyash-dev@proton.me. He is also reachable as @aceyash-dev on GitHub, and as yash.tgz on Instagram and Intridium. For anything related to The Ace Base, ace-base.cc is the canonical starting point.',
     links: [
       { label: 'aceyash-dev@proton.me', href: `mailto:${site.email}` },
       { label: 'GitHub', href: site.github, external: true }
