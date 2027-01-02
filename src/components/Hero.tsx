@@ -8,6 +8,7 @@ import { ArrowRightUpIcon } from '@solar-icons/react/linear/arrow-right-up';
 import { Buildings3Icon } from '@solar-icons/react/linear/buildings-3';
 import { CodeIcon } from '@solar-icons/react/linear/code';
 import { MapPointIcon } from '@solar-icons/react/linear/map-point';
+import { RotatingText } from './vendor/reactbits/RotatingText';
 import { SheenPill } from './SheenPill';
 import { site } from '../data/site';
 
@@ -88,7 +89,7 @@ export function Hero() {
               </span>
               <span>
                 <CodeIcon size={16} aria-hidden="true" />
-                React · TypeScript · Node.js
+                <RotatingText texts={['React', 'TypeScript', 'Node.js', 'Go', 'Rust']} interval={2400} />
               </span>
             </div>
           </div>

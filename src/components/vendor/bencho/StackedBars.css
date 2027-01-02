@@ -1,0 +1,111 @@
+.sb {
+  --sb-ink: var(--orange-deep);
+  --sb-soft: color-mix(in srgb, var(--orange) 38%, var(--line));
+  margin-top: 1.5rem;
+  padding: 1rem 1.1rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: color-mix(in srgb, var(--paper) 82%, transparent);
+}
+
+.sb-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.sb-title {
+  font-size: var(--step--1);
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft);
+}
+
+.sb-total {
+  font-size: var(--step--1);
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.sb-plot {
+  position: relative;
+  width: 100%;
+  touch-action: pan-y;
+}
+
+.sb-base {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--line-strong);
+}
+
+.sb-col {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 2px;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s var(--ease, ease), opacity 0.2s var(--ease, ease);
+  opacity: 0.78;
+}
+
+.sb-col[data-on] {
+  background: color-mix(in srgb, var(--orange) 12%, transparent);
+  box-shadow: inset 0 0 0 1px var(--orange-deep);
+  opacity: 1;
+}
+
+.sb-bar {
+  display: block;
+  width: 100%;
+  max-width: 1.4rem;
+  min-height: 2px;
+  border-radius: 3px 3px 0 0;
+  background: var(--sb-soft);
+  transition: height 0.5s cubic-bezier(0.2, 1, 0.8, 1) calc(var(--i, 0) * 18ms), background-color 0.2s ease;
+}
+
+.sb-col[data-on] .sb-bar {
+  background: var(--sb-ink);
+}
+
+.sb-tip {
+  position: absolute;
+  top: 0.2rem;
+  transform: translateX(-50%);
+  padding: 0.25rem 0.55rem;
+  border-radius: 0.5rem;
+  background: var(--dark, #24221f);
+  color: var(--milk, #f7f4ec);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  pointer-events: none;
+  transition: left 0.25s cubic-bezier(0.2, 1, 0.8, 1);
+  z-index: 1;
+}
+
+.sb-axis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.4rem;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sb-col,
+  .sb-bar,
+  .sb-tip {
+    transition-duration: 0.01ms;
+    transition-delay: 0s;
+  }
+}

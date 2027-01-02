@@ -2,6 +2,7 @@ import { Glass } from 'glisse';
 import { ArrowUpIcon } from '@solar-icons/react/linear/arrow-up';
 import { ArrowRightUpIcon } from '@solar-icons/react/linear/arrow-right-up';
 import { LetterOpenedIcon } from '@solar-icons/react/linear/letter-opened';
+import { LineHoverLink } from './vendor/vengeance/LineHoverLink';
 import { GithubIcon, InstagramIcon } from './icons';
 import { site } from '../data/site';
 
@@ -21,9 +22,9 @@ export function SiteFooter() {
           <Glass className="footer-card">
             <span className="footer-pill">based in</span>
             <p className="footer-value">Varanasi, India</p>
-            <a className="footer-link" href="https://maps.google.com/?q=Varanasi" target="_blank" rel="noopener noreferrer">
+            <LineHoverLink className="footer-link" variant="slide" href="https://maps.google.com/?q=Varanasi" target="_blank" rel="noopener noreferrer">
               Google Maps <ArrowRightUpIcon size={14} aria-hidden="true" />
-            </a>
+            </LineHoverLink>
           </Glass>
 
           <Glass className="footer-card">
@@ -56,7 +57,10 @@ export function SiteFooter() {
 
         <div className="footer-bottom">
           <span suppressHydrationWarning>
-            © {year} Ace Yash · <a href={site.aceBase} target="_blank" rel="noopener noreferrer">The Ace Base</a>
+            © {year} Ace Yash ·{' '}
+            <LineHoverLink variant="double" href={site.aceBase} target="_blank" rel="noopener noreferrer">
+              The Ace Base
+            </LineHoverLink>
           </span>
           <a className="to-top" href="#top">
             Back to top

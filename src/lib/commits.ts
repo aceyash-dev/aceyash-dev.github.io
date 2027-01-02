@@ -86,7 +86,7 @@ export async function fetchLatestCommits(signal: AbortSignal): Promise<Commit[]>
   if (!Array.isArray(payload)) throw new Error('Invalid commit feed');
 
   return payload
-    .slice(0, 3)
+    .slice(0, 30)
     .map(normalizeCommit)
     .filter((commit): commit is Commit => commit !== null);
 }
@@ -114,7 +114,7 @@ export async function fetchPublicCommitsFallback(signal: AbortSignal): Promise<C
 
   return payload.items
     .filter((item) => item.repository?.visibility === 'public' || item.repository?.private === false)
-    .slice(0, 3)
+    .slice(0, 30)
     .map(normalizeSearchItem);
 }
 

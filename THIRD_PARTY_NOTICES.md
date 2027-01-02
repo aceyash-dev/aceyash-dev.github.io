@@ -9,7 +9,8 @@ Files in `src/components/vendor/reactbits/` are adapted from
 [React Bits](https://reactbits.dev/) by David Haz
 ([source repository](https://github.com/DavidHDev/react-bits)).
 
-Components used: `BlurText`, `ClickSpark`, `Magnet`, `ShinyText`, and `SpotlightCard`.
+Components used: `BlurText`, `ClickSpark`, `Magnet`, `RotatingText`,
+`ShinyText`, and `SpotlightCard`.
 
 License: **MIT + Commons Clause License Condition v1.0**
 
@@ -37,6 +38,39 @@ License: **MIT + Commons Clause License Condition v1.0**
 > LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 > OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 > SOFTWARE.
+
+## Magic UI
+
+Files in `src/components/vendor/magicui/` are adapted from
+[Magic UI](https://magicui.design/) ([source repository](https://github.com/magicuidesign/magicui)).
+
+Components used: `AnimatedList`, `BlurFade`, `BorderBeam`, `DotPattern`,
+`Marquee`, `NumberTicker`, `ScrollProgress`, and `Terminal`.
+
+License: **MIT** — Copyright (c) Magic UI.
+
+## Bencho
+
+`src/components/vendor/bencho/StackedBars.tsx` and `StackedBars.css` are adapted
+from Bencho's [Stacked bars](https://bencho.dev/blocks/stacked-bars) block by
+Lorenzo Cabra ([source repository](https://github.com/cabralorenzo/bencho)).
+
+License: **MIT** — Copyright (c) 2026 Lorenzo Cabra.
+
+## Vengeance UI
+
+`src/components/vendor/vengeance/LineHoverLink.tsx` and `LineHoverLink.css` are
+adapted from Vengeance UI's [Line Hover Link](https://www.vengenceui.com/components/line-hover-link)
+by Ashutosh ([source repository](https://github.com/Ashutoshx11/VengeanceUI)).
+
+License: **MIT** — Copyright (c) 2025-2026 Ashutoshx7.
+
+## Libraries.dev
+
+The commit feed's loading indicator uses the [`thinking-orbs`](https://www.npmjs.com/package/thinking-orbs)
+npm package (Libraries.dev, https://libraries.dev/orbs), installed unmodified.
+
+License: **MIT** — Copyright (c) 2026 Jakub Antalik.
 
 ## OriginKit
 

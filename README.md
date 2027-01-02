@@ -42,15 +42,22 @@ Canonical URL: <https://ace.devs.surf/>
 - **Motion** for scroll-linked reveals and reduced-motion-aware transitions
 - **Lenis** for inertial scrolling on capable pointers
 - **React Bits** source-owned components: `BlurText`, `ClickSpark`, `Magnet`,
-  `ShinyText` (hero accent), `SpotlightCard` (light theme, orange spotlight)
+  `RotatingText` (hero meta line), `ShinyText` (hero accent), `SpotlightCard`
+  (light theme, orange spotlight)
+- **Magic UI** components: `AnimatedList` (commit feed), `BlurFade`,
+  `BorderBeam`, `DotPattern`, `Marquee`, `NumberTicker`, `ScrollProgress`,
+  `Terminal`
+- **Bencho** block: `StackedBars` — the 14-day commit rhythm under Activity
+- **Libraries.dev** `thinking-orbs` (npm) — the commit feed loading state
+- **Vengeance UI** `LineHoverLink` — footer link hover lines
 - **Solar Icons** — Linear icons via `@solar-icons/react`
 - A single hand-written stylesheet (`src/styles/global.css`) — no CSS framework
 
 No Tailwind, no component-library runtime, no icon-font dependencies.
 
-React Bits is a registry, not a runtime package; the small pieces this site
-uses live in `src/components/vendor/reactbits/` with notices in
-[`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md). The OriginKit registry
+These are registries, not runtime packages; the small pieces this site uses
+live in `src/components/vendor/reactbits/`, `magicui/`, `bencho/` and
+`vengeance/` with notices in [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md). The OriginKit registry
 (www.originkit.dev) was unreachable from the build environment, so no
 OriginKit code is bundled — see *OriginKit* in the notices for what was
 recreated from their documented patterns instead.

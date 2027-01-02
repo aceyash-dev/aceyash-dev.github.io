@@ -2,8 +2,10 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { GitCommitIcon } from '@solar-icons/react/linear/git-commit';
 import { LockKeyholeIcon } from '@solar-icons/react/linear/lock-keyhole';
 import { ArrowRightUpIcon } from '@solar-icons/react/linear/arrow-right-up';
+import { ThinkingOrb } from 'thinking-orbs';
 import { SectionHeading } from './SectionHeading';
-import { Reveal } from './Reveal';
+import { AnimatedList } from './vendor/magicui/AnimatedList';
+import { StackedBars, type StackedBar } from './vendor/bencho/StackedBars';
 import {
   fetchLatestCommits,
   fetchPublicCommitsFallback,
@@ -13,6 +15,29 @@ import {
 import { formatAbsoluteDate, formatRelativeDate, toIsoString } from '../lib/format';
 
 type FeedStatus = 'loading' | 'ready' | 'error';
+
+/** Last `days` of commits, one bar per day — the Bencho stacked-bars shape. */
+function buildCommitChart(commits: Commit[], days = 14): StackedBar[] {
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  const bars: StackedBar[] = [];
+
+  for (let offset = days - 1; offset >= 0; offset--) {
+    const start = new Date(today);
+    start.setDate(today.getDate() - offset);
+    const end = new Date(start);
+    end.setDate(start.getDate() + 1);
+    const value = commits.filter((commit) => {
+      if (!commit.date) return false;
+      const time = new Date(commit.date).getTime();
+      return !Number.isNaN(time) && time >= start.getTime() && time < end.getTime();
+    }).length;
+    const label = formatAbsoluteDate(start.toISOString());
+    bars.push({ label, short: label.slice(0, 6), value });
+  }
+
+  return bars;
+}
 type FeedSource = 'primary' | 'fallback' | null;
 
 type CommitCardProps = {
@@ -146,25 +171,10 @@ export function CommitFeed() {
 
       <div className="commit-panel">
         {status === 'loading' ? (
-        <div
-          className="commit-skeleton"
-          aria-hidden="true"
-        >
-          {[0, 1, 2].map((row) => (
-            <div className="commit-skeleton__row" key={row}>
-              <span className="commit-skeleton__icon" />
-              <div className="commit-skeleton__bars">
-                <span />
-                <span />
-                <span />
-              </div>
-              <div className="commit-skeleton__time">
-                <span />
-                <span />
-              </div>
-            </div>
-          ))}
-        </div>
+          <div className="commit-loading" role="status">
+            <ThinkingOrb state="searching" size={20} theme="light" />
+            <span>Loading recent commits…</span>
+          </div>
         ) : null}
 
         <div className="commit-content" aria-live="polite">
@@ -175,13 +185,15 @@ export function CommitFeed() {
                   Public commits only · fallback feed
                 </div>
               ) : null}
-              <div className="commit-list">
+              <AnimatedList className="commit-list">
                 {commits.slice(0, 3).map((commit, index) => (
-                  <Reveal key={`${commit.url || commit.repo}-${index}`} delay={index * 0.08} y={16}>
-                    <CommitCard commit={commit} index={index} now={now} />
-                  </Reveal>
+                  <CommitCard key={`${commit.url || commit.repo}-${index}`} commit={commit} index={index} now={now} />
                 ))}
-              </div>
+              </AnimatedList>
+
+              {commits.length ? (
+                <StackedBars bars={buildCommitChart(commits)} title="Commit rhythm · last 14 days" />
+              ) : null}
             </>
           ) : null}
 
@@ -193,8 +205,6 @@ export function CommitFeed() {
               </button>
             </div>
           ) : null}
-
-          {status === 'loading' ? <span className="sr-only">Loading recent commits…</span> : null}
         </div>
       </div>
       </div>

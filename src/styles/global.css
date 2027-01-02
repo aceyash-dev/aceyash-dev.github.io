@@ -785,15 +785,15 @@ html {
   cursor: pointer;
 }
 .commit-retry:hover { background: var(--orange); border-color: var(--orange); color: var(--ink); }
-.commit-skeleton { padding: 1.25rem clamp(1rem, 2.5vw, 1.5rem); display: grid; gap: 1rem; }
-.commit-skeleton__row { display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; align-items: center; }
-.commit-skeleton__icon { width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--milk-2); }
-.commit-skeleton__bars { display: grid; gap: 0.4rem; }
-.commit-skeleton__bars span { height: 0.7rem; border-radius: 4px; background: var(--milk-2); animation: pulse 1.4s ease-in-out infinite; }
-.commit-skeleton__bars span:nth-child(1) { width: 62%; }
-.commit-skeleton__bars span:nth-child(2) { width: 84%; }
-.commit-skeleton__time { display: grid; gap: 0.4rem; justify-items: end; }
-.commit-skeleton__time span { width: 3.4rem; height: 0.7rem; border-radius: 4px; background: var(--milk-2); animation: pulse 1.4s ease-in-out infinite; }
+.commit-loading {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.25rem clamp(1rem, 2.5vw, 1.5rem);
+  font-size: var(--step--1);
+  color: var(--ink-soft);
+}
+.commit-loading canvas { flex: none; }
 @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
 
 /* ============ About ============ */

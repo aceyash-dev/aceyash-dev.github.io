@@ -94,11 +94,13 @@ for (const file of ['llms.txt', 'llms-full.txt']) {
 // 7. No leaked local URLs or secrets
 check('no localhost URLs in artifact', !/localhost|127\.0\.0\.1/.test(html));
 
-// 8. Payload weight sanity
+// 8. Payload weight sanity — budget raised from 450 KB to 480 KB when the
+// ReactBits Rotating Text, Magic UI Animated List, Bencho Stacked bars,
+// Libraries.dev ThinkingOrb and Vengeance UI Line Hover Link went in.
 const js = html.match(/\/assets\/index-[^"]+\.js/);
 if (js) {
   const size = statSync(dist(js[0].slice(1))).size;
-  check(`JS bundle under 450 KB (actual ${(size / 1024).toFixed(0)} KB)`, size < 450 * 1024);
+  check(`JS bundle under 480 KB (actual ${(size / 1024).toFixed(0)} KB)`, size < 480 * 1024);
 }
 
 if (failures.length) {

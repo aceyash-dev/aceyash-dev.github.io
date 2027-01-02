@@ -78,7 +78,7 @@ async function requestCommits(token) {
       const repo = item.repository;
       return repo?.visibility === 'public' || repo?.private === false;
     })
-    .slice(0, 3)
+    .slice(0, 30)
     .map(item => {
       const repo = item.repository || {};
       return {
