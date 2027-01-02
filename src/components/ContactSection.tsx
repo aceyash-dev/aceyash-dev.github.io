@@ -1,5 +1,6 @@
 import Magnet from './vendor/reactbits/Magnet';
 import { CopyButton } from './vendor/animate-ui/CopyButton';
+import { MagicCard } from './vendor/magicui/MagicCard';
 import { ArrowUpRight01Icon } from './vendor/hugeicons-animated/arrow-up-right-01';
 import { Mail01Icon } from './vendor/hugeicons-animated/mail-01';
 import { Buildings3Icon } from '@solar-icons/react/linear/buildings-3';
@@ -30,6 +31,7 @@ export function ContactSection() {
           </p>
         </Reveal>
 
+        <MagicCard className="contact-card">
         <div className="contact-foot">
           <div>
             <p className="contact-note">
@@ -74,6 +76,7 @@ export function ContactSection() {
             <CopyButton content={site.email} label="Copy email address" className="animate-copy-btn--lg" />
           </div>
         </div>
+        </MagicCard>
       </div>
     </section>
   );

@@ -14,11 +14,11 @@ export function AboutSection() {
       <div className="container">
         <SectionHeading
           id="about-title"
-          index="04"
+          index="02"
           label="About"
           title="Behind the"
           accent="work"
-          meta="Developer · Founder & CEO · Varanasi, India"
+          meta="Developer · Founder & CEO · Ramnagar, Varanasi, India"
         />
 
         <div className="about-grid">
@@ -40,7 +40,7 @@ export function AboutSection() {
           </div>
 
           <div className="about-copy">
-            <p className="about-lead">Developer and founder of The Ace Base, based in Varanasi, India.</p>
+            <p className="about-lead">Developer and founder of The Ace Base, based in Ramnagar, Varanasi, India.</p>
             <p style={{ fontSize: 'var(--step-0)', color: 'var(--ink-soft)' }}>
               I build web applications with HTML, CSS, JavaScript, TypeScript and React, plus
               native Android software. I lead product and engineering at The Ace Base.

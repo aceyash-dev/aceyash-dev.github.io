@@ -5,9 +5,9 @@ import { MotionConfig } from 'motion/react';
 import { SiteHeader } from './components/SiteHeader';
 import { Hero } from './components/Hero';
 import { ProjectGrid } from './components/ProjectGrid';
-import { IdCardSection } from './components/IdCardSection';
 import { LeadershipSection } from './components/LeadershipSection';
 import { AboutSection } from './components/AboutSection';
+import { LocationSection } from './components/LocationSection';
 import { SkillsSection } from './components/SkillsSection';
 import { ContactSection } from './components/ContactSection';
 import { SiteFooter } from './components/SiteFooter';
@@ -72,7 +72,6 @@ export default function App() {
             </Marquee>
           </div>
           <ProjectGrid />
-          <IdCardSection />
         </div>
 
         <div
@@ -81,6 +80,7 @@ export default function App() {
         >
           <AboutSection />
           <LeadershipSection />
+          <LocationSection />
         </div>
 
         <div

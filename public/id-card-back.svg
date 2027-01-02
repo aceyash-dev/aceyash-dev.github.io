@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1125" width="800" height="1125">
+  <rect width="800" height="1125" fill="#f5f5f2"/>
+  <rect x="24" y="24" width="752" height="1077" fill="none" stroke="#111111" stroke-width="4"/>
+  <text x="56" y="120" fill="#111111" font-family="monospace" font-size="22" letter-spacing="6">ACE ID</text>
+  <text x="56" y="260" fill="#111111" font-family="Georgia, serif" font-size="78">Ace Yash</text>
+  <text x="56" y="330" fill="#52524d" font-family="monospace" font-size="26">@aceyash-dev</text>
+  <line x1="56" y1="400" x2="744" y2="400" stroke="#111111" stroke-width="2"/>
+  <text x="56" y="470" fill="#52524d" font-family="monospace" font-size="22">LOCATION</text>
+  <text x="56" y="512" fill="#111111" font-family="Georgia, serif" font-size="44">Ramnagar, Varanasi</text>
+  <text x="56" y="560" fill="#111111" font-family="Georgia, serif" font-size="44">Uttar Pradesh, India</text>
+  <text x="56" y="660" fill="#52524d" font-family="monospace" font-size="22">ROLE</text>
+  <text x="56" y="702" fill="#111111" font-family="Georgia, serif" font-size="44">Founder &amp; CEO, The Ace Base</text>
+  <text x="56" y="820" fill="#52524d" font-family="monospace" font-size="22">WEB</text>
+  <text x="56" y="862" fill="#111111" font-family="monospace" font-size="34">ace.devs.surf</text>
+  <line x1="56" y1="960" x2="744" y2="960" stroke="#111111" stroke-width="2"/>
+  <text x="56" y="1020" fill="#52524d" font-family="monospace" font-size="22">ISSUED BY ACE ID · identity.ace-base.cc</text>
+</svg>

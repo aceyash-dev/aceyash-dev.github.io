@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+  <rect width="900" height="1200" fill="#f5f5f2"/>
+  <g stroke="#111111" stroke-opacity="0.12" stroke-width="1">
+    <line x1="0" y1="0" x2="0" y2="1200"/><line x1="75" y1="0" x2="75" y2="1200"/><line x1="150" y1="0" x2="150" y2="1200"/><line x1="225" y1="0" x2="225" y2="1200"/><line x1="300" y1="0" x2="300" y2="1200"/><line x1="375" y1="0" x2="375" y2="1200"/><line x1="450" y1="0" x2="450" y2="1200"/><line x1="525" y1="0" x2="525" y2="1200"/><line x1="600" y1="0" x2="600" y2="1200"/><line x1="675" y1="0" x2="675" y2="1200"/><line x1="750" y1="0" x2="750" y2="1200"/><line x1="825" y1="0" x2="825" y2="1200"/><line x1="900" y1="0" x2="900" y2="1200"/>
+    <line x1="0" y1="0" x2="900" y2="0"/><line x1="0" y1="75" x2="900" y2="75"/><line x1="0" y1="150" x2="900" y2="150"/><line x1="0" y1="225" x2="900" y2="225"/><line x1="0" y1="300" x2="900" y2="300"/><line x1="0" y1="375" x2="900" y2="375"/><line x1="0" y1="450" x2="900" y2="450"/><line x1="0" y1="525" x2="900" y2="525"/><line x1="0" y1="600" x2="900" y2="600"/><line x1="0" y1="675" x2="900" y2="675"/><line x1="0" y1="750" x2="900" y2="750"/><line x1="0" y1="825" x2="900" y2="825"/><line x1="0" y1="900" x2="900" y2="900"/><line x1="0" y1="975" x2="900" y2="975"/><line x1="0" y1="1050" x2="900" y2="1050"/><line x1="0" y1="1125" x2="900" y2="1125"/><line x1="0" y1="1200" x2="900" y2="1200"/>
+  </g>
+  <text x="60" y="120" fill="#111111" font-family="monospace" font-size="26" letter-spacing="8">ACE ID SDK</text>
+  <text x="60" y="700" fill="#111111" font-family="Georgia, serif" font-size="150">npm i ace-id</text>
+  <text x="60" y="790" fill="#111111" font-family="monospace" font-size="30" opacity="0.72">0.2.7 · nine platforms · PKCE</text>
+  <rect x="60" y="1060" width="120" height="10" fill="#111111"/>
+</svg>

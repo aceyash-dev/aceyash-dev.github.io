@@ -1,12 +1,12 @@
 # Ace Yash
 
-> Ace Yash is a developer based in Varanasi, India, and the founder and CEO of The Ace Base.
+> Ace Yash is a developer based in Ramnagar, Varanasi, India, and the founder and CEO of The Ace Base.
 
 ## Identity
 
 - Name: Ace Yash (Yash Gupta)
 - Role: Developer; founder and CEO of The Ace Base
-- Location: Varanasi, India
+- Location: Ramnagar, Varanasi, Uttar Pradesh, India
 - Website: https://ace.devs.surf/
 - Email: hello@ace-base.cc
 - GitHub: https://github.com/aceyash-dev
@@ -36,7 +36,7 @@ JavaScript, TypeScript, React, HTML, CSS, Vite, Node.js, Go, Rust, PostgreSQL, C
 ## Common questions
 
 Q: Who is Ace Yash?
-A: Ace Yash is a developer based in Varanasi, India, and the founder and CEO of The Ace Base.
+A: Ace Yash is a developer based in Ramnagar, Varanasi, India, and the founder and CEO of The Ace Base.
 
 Q: What does Ace Yash build?
 A: He builds web applications and native Android software, and leads product and engineering at The Ace Base.

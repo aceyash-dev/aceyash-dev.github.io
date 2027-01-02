@@ -29,7 +29,7 @@ const html = existsSync(indexPath) ? readFileSync(indexPath, 'utf8') : '';
 // 2. Prerendered content
 const rootMatch = html.match(/<div id="root">([\s\S]*?)<\/div>\s*<noscript>/);
 check('root contains prerendered markup', Boolean(rootMatch && rootMatch[1].length > 20000));
-for (const marker of ['id="work"', 'id="id-card"', 'id="ace-base"', 'id="about"', 'id="skills"', 'id="contact"', 'The Ace Base', 'Who is Ace Yash?']) {
+for (const marker of ['id="work"', 'id="ace-base"', 'id="about"', 'id="skills"', 'id="contact"', 'The Ace Base', 'Who is Ace Yash?']) {
   check(`markup contains ${marker}`, html.includes(marker));
 }
 

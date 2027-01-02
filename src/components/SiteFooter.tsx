@@ -21,8 +21,8 @@ export function SiteFooter() {
 
           <Glass className="footer-card">
             <span className="footer-pill">based in</span>
-            <p className="footer-value">Varanasi, India</p>
-            <LineHoverLink className="footer-link" variant="slide" href="https://maps.google.com/?q=Varanasi" target="_blank" rel="noopener noreferrer">
+            <p className="footer-value">Ramnagar, Varanasi, India</p>
+            <LineHoverLink className="footer-link" variant="slide" href="https://maps.google.com/?q=Ramnagar,+Varanasi,+Uttar+Pradesh" target="_blank" rel="noopener noreferrer">
               Google Maps <ArrowUpRight01Icon size={14} aria-hidden="true" />
             </LineHoverLink>
           </Glass>

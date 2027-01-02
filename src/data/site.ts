@@ -9,6 +9,8 @@ export type ProjectLink = {
 export type Project = {
   id: string;
   name: string;
+  /** Cover art for the accordion gallery panel. */
+  cover: string;
   category: string;
   tagline: string;
   description: string;
@@ -63,7 +65,7 @@ export const site = {
   shortName: 'Yash',
   role: 'Developer',
   jobTitle: 'Developer',
-  location: 'Varanasi, India',
+  location: 'Ramnagar, Varanasi, India',
   email: 'hello@ace-base.cc',
   github: 'https://github.com/aceyash-dev',
   instagram: 'https://www.instagram.com/tab.gl/',
@@ -88,6 +90,7 @@ export const navLinks: NavLink[] = [
 export const projects: Project[] = [
   {
     id: 'ace-base',
+    cover: '/covers/ace-base.svg',
     name: 'The Ace Base',
     category: 'Technology group',
     tagline: 'Independent technology group founded by Ace Yash.',
@@ -105,6 +108,7 @@ export const projects: Project[] = [
   },
   {
     id: 'ace-id',
+    cover: '/covers/ace-id.svg',
     name: 'Ace ID',
     category: 'Identity service',
     tagline: 'Your ID, your sign-in.',
@@ -121,6 +125,7 @@ export const projects: Project[] = [
   },
   {
     id: 'aidc',
+    cover: '/covers/aidc.svg',
     name: 'AIDC',
     category: 'Developer console',
     tagline: 'Manage apps that use Ace ID.',
@@ -137,6 +142,7 @@ export const projects: Project[] = [
   },
   {
     id: 'ace-id-sdk',
+    cover: '/covers/ace-id-sdk.svg',
     name: 'Ace ID SDK',
     category: 'Client libraries',
     tagline: 'Add sign-in to your app.',
@@ -154,6 +160,7 @@ export const projects: Project[] = [
   },
   {
     id: 'aid-cli',
+    cover: '/covers/aid-cli.svg',
     name: 'Ace ID CLI',
     category: 'Command-line tool',
     tagline: 'Work with Ace ID from a terminal.',
@@ -254,7 +261,7 @@ export const faqs: FaqItem[] = [
     id: 'who-is-ace-yash',
     question: 'Who is Ace Yash?',
     answer:
-      'Ace Yash is a developer based in Varanasi, India, and the founder and CEO of The Ace Base. He builds web products, native Android software, interfaces, and developer-focused tools, with a bias toward fast, deliberate, accessible interfaces.'
+      'Ace Yash is a developer based in Ramnagar, Varanasi, India, and the founder and CEO of The Ace Base. He builds web products, native Android software, interfaces, and developer-focused tools, with a bias toward fast, deliberate, accessible interfaces.'
   },
   {
     id: 'what-does-ace-yash-do',

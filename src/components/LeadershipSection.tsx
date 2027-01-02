@@ -60,7 +60,7 @@ export function LeadershipSection() {
               <GlobalIcon size={17} aria-hidden="true" />
               <span>
                 <b>Ace Yash — Founder &amp; CEO.</b> Software &amp; digital infrastructure, from
-                Varanasi, India.
+                Ramnagar, Varanasi, India.
               </span>
             </div>
           </div>

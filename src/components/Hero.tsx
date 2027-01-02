@@ -1,8 +1,6 @@
 import ClickSpark from './vendor/reactbits/ClickSpark';
 import ShinyText from './vendor/reactbits/ShinyText';
 import Dither from './vendor/reactbits/Dither';
-import { BorderBeam } from './vendor/magicui/BorderBeam';
-import { NoiseTexture } from './vendor/magicui/NoiseTexture';
 import { Glass } from 'glisse';
 import { ArrowDown01Icon } from './vendor/hugeicons-animated/arrow-down-01';
 import { ArrowUpRight01Icon } from './vendor/hugeicons-animated/arrow-up-right-01';
@@ -10,6 +8,7 @@ import { Buildings3Icon } from '@solar-icons/react/linear/buildings-3';
 import { CodeIcon } from '@solar-icons/react/linear/code';
 import { MapPointIcon } from '@solar-icons/react/linear/map-point';
 import { RotatingText } from './vendor/reactbits/RotatingText';
+import { HeroLanyard } from './HeroLanyard';
 import { SheenPill } from './SheenPill';
 import { site } from '../data/site';
 
@@ -82,7 +81,7 @@ export function Hero() {
             <div className="hero-meta">
               <span>
                 <MapPointIcon size={16} aria-hidden="true" />
-                Varanasi, India
+                Ramnagar, Varanasi, India
               </span>
               <span>
                 <Buildings3Icon size={16} aria-hidden="true" />
@@ -95,18 +94,9 @@ export function Hero() {
             </div>
           </div>
 
-          <div className="portrait-wrap">
+          <div className="portrait-wrap lanyard-wrap">
             <span className="portrait-ring" aria-hidden="true" />
-            <figure className="portrait-arch" style={{ position: 'relative' }}>
-              <img
-                src="/me.jpg"
-                width={460}
-                height={460}
-                alt="White flame emblem — Ace Yash's personal mark for The Ace Base"
-              />
-              <NoiseTexture frequency={0.9} octaves={4} slope={0.09} noiseOpacity={0.6} />
-              <BorderBeam size={200} duration={12} colorFrom="#111111" colorTo="#eaeae4" />
-            </figure>
+            <HeroLanyard />
             <Glass className="portrait-card glisse-portrait-card">
               <b>The Ace Base</b>
               <span>
