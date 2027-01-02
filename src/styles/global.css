@@ -565,6 +565,8 @@ html {
   justify-content: space-between;
   gap: 1rem;
   margin-bottom: 1.1rem;
+  /* keep the category clear of the round arrow button */
+  padding-right: calc(2.3rem + 0.9rem);
 }
 .project__index {
   font-family: var(--font-display);
