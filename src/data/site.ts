@@ -64,10 +64,12 @@ export const site = {
   role: 'Developer',
   jobTitle: 'Developer',
   location: 'Varanasi, India',
-  email: 'aceyash-dev@proton.me',
+  email: 'hello@ace-base.cc',
   github: 'https://github.com/aceyash-dev',
-  instagram: 'https://instagram.com/yash.hits',
-  instagramHandle: '@yash.hits',
+  instagram: 'https://www.instagram.com/tab.gl/',
+  instagramHandle: '@tab.gl',
+  bluesky: 'https://bsky.app/profile/ace-base.cc',
+  blueskyHandle: '@ace-base.cc',
   aceBase: 'https://ace-base.cc/',
   aceId: 'https://identity.ace-base.cc/',
   aceConsole: 'https://console.ace-base.cc/',
@@ -87,12 +89,12 @@ export const projects: Project[] = [
   {
     id: 'ace-base',
     name: 'The Ace Base',
-    category: 'Technology company',
-    tagline: 'Independent technology company founded by Ace Yash.',
+    category: 'Technology group',
+    tagline: 'Independent technology group founded by Ace Yash.',
     description:
-      'The Ace Base builds web applications, identity infrastructure, and developer software.',
+      'Builds software, identity services, developer tools and web experiences — the company behind Ace ID, AIDC, the SDK and the CLI.',
     role: 'Founder & CEO',
-    stack: ['Web applications', 'Identity', 'Developer tools'],
+    stack: ['Identity', 'Developer tools', 'Web experiences'],
     href: site.aceBase,
     external: true,
     featured: true,
@@ -103,50 +105,67 @@ export const projects: Project[] = [
   },
   {
     id: 'ace-id',
-    name: 'AceID',
-    category: 'Identity & Auth',
-    tagline: 'Fast & secure authentication for non-Googlers.',
+    name: 'Ace ID',
+    category: 'Identity service',
+    tagline: 'Your ID, your sign-in.',
     description:
-      'An independent OpenID Connect identity provider with passkeys, authenticator-app MFA, device authorization, PAR, DPoP and a read-only REST API.',
-    role: 'Creator & Architect',
-    stack: ['TypeScript', 'Go', 'Rust', 'OIDC'],
+      'The identity service behind sign-in for connected apps: email and password, magic link, social sign-in, OpenID Connect, passkeys, authenticator codes, trusted browsers, sessions, public profiles, webhooks and ID recovery.',
+    role: 'Creator & architect',
+    stack: ['TypeScript', 'Go', 'Rust', 'OpenID Connect'],
     href: site.aceId,
     external: true,
     links: [
       { label: 'identity.ace-base.cc', href: site.aceId, external: true },
-      { label: 'Console', href: site.aceConsole, external: true }
+      { label: 'Guide', href: `${site.docs}projects/ace-id`, external: true }
     ]
   },
   {
     id: 'aidc',
     name: 'AIDC',
     category: 'Developer console',
-    tagline: 'Ace Identity Developer Console.',
+    tagline: 'Manage apps that use Ace ID.',
     description:
-      'The public console for Ace ID applications: OAuth clients, redirect URIs, API keys, analytics and an MCP server for agents.',
-    role: 'Creator & Architect',
-    stack: ['React', 'Vite', 'OIDC'],
+      'The web console for apps connected to Ace ID: OAuth and OpenID Connect clients, redirect URLs, credentials, app branding and activity, with a REST API and an MCP server.',
+    role: 'Creator & architect',
+    stack: ['React', 'Vite', 'OIDC', 'MCP'],
     href: site.aceConsole,
     external: true,
     links: [
       { label: 'console.ace-base.cc', href: site.aceConsole, external: true },
-      { label: 'Documentation', href: site.docs, external: true }
+      { label: 'Guide', href: `${site.docs}projects/aidc`, external: true }
     ]
   },
   {
     id: 'ace-id-sdk',
-    name: 'Ace ID SDK & CLI',
+    name: 'Ace ID SDK',
     category: 'Client libraries',
-    tagline: 'Sign in with Ace ID from any stack.',
+    tagline: 'Add sign-in to your app.',
     description:
-      'Official client libraries for JavaScript, Python, Go, Rust, Dart, Flutter, PHP, Android and iOS, plus the static aid CLI for managing Ace ID apps.',
+      'Official libraries for JavaScript, React, server apps, Python, Go, Rust, Dart, Flutter, PHP, Android and iOS — Authorization Code with PKCE, version 0.2.7.',
     role: 'Creator & maintainer',
-    stack: ['TypeScript', 'Go', 'Rust', 'Android', 'Swift'],
-    href: site.docs,
+    stack: ['TypeScript', 'Python', 'Go', 'Rust', 'Android', 'Swift'],
+    href: `${site.docs}projects/ace-id-sdk`,
     external: true,
     links: [
-      { label: 'SDK docs', href: site.docs, external: true },
+      { label: 'SDK guide', href: `${site.docs}projects/ace-id-sdk`, external: true },
+      { label: 'npm ace-id', href: 'https://www.npmjs.com/package/ace-id', external: true },
       { label: 'GitHub', href: 'https://github.com/tab-gl/aid-sdk', external: true }
+    ]
+  },
+  {
+    id: 'aid-cli',
+    name: 'Ace ID CLI',
+    category: 'Command-line tool',
+    tagline: 'Work with Ace ID from a terminal.',
+    description:
+      'One static binary — a Zig shell over the Rust aid-core library — to sign in, manage apps and OAuth clients and connect a local project. Version 2.2.2.',
+    role: 'Creator & maintainer',
+    stack: ['Zig', 'Rust', 'OAuth 2.0'],
+    href: `${site.docs}projects/aid-cli`,
+    external: true,
+    links: [
+      { label: 'CLI guide', href: `${site.docs}projects/aid-cli`, external: true },
+      { label: 'Release 2.2.2', href: 'https://github.com/tab-gl/aid-cli/releases/tag/v2.2.2', external: true }
     ]
   }
 ];
@@ -253,7 +272,7 @@ export const faqs: FaqItem[] = [
     id: 'what-is-the-ace-base',
     question: 'What is The Ace Base?',
     answer:
-      'The Ace Base builds software and digital infrastructure across web applications, identity, developer tools, and user interfaces. Its public footprint includes Ace ID at identity.ace-base.cc, the AIDC console at console.ace-base.cc, the Ace ID SDK and CLI, and the documentation site at docs.ace-base.cc.',
+      'The Ace Base is an independent technology group. It builds software, identity services, developer tools and web experiences: Ace ID at identity.ace-base.cc, the AIDC console at console.ace-base.cc, the Ace ID SDK and CLI, and the documentation at docs.ace-base.cc.',
     links: [
       { label: 'The Ace Base', href: site.aceBase, external: true },
       { label: 'Documentation', href: site.docs, external: true }
@@ -269,7 +288,7 @@ export const faqs: FaqItem[] = [
     id: 'projects',
     question: 'What projects has Ace Yash developed?',
     answer:
-      'Public work includes The Ace Base, Ace ID, AIDC, and the Ace ID SDK and CLI. The Ace Base is his independent technology company; Ace ID is its identity and authentication platform.',
+      'Public work includes The Ace Base, Ace ID, AIDC, the Ace ID SDK and the Ace ID CLI. The Ace Base is his independent technology group; Ace ID is its identity service.',
     links: [
       { label: 'The Ace Base', href: site.aceBase, external: true },
       { label: 'AceID', href: site.aceId, external: true },
@@ -280,9 +299,9 @@ export const faqs: FaqItem[] = [
     id: 'contact',
     question: 'How can someone contact Ace Yash?',
     answer:
-      'The most direct route is email at aceyash-dev@proton.me. He is also reachable as @aceyash-dev on GitHub and @yash.hits on Instagram. For anything related to The Ace Base, the company site at ace-base.cc is the canonical starting point.',
+      'The most direct route is email at hello@ace-base.cc. He is also reachable as @aceyash-dev on GitHub, @tab.gl on Instagram and @ace-base.cc on Bluesky. For anything related to The Ace Base, ace-base.cc is the canonical starting point.',
     links: [
-      { label: 'aceyash-dev@proton.me', href: `mailto:${site.email}` },
+      { label: 'hello@ace-base.cc', href: `mailto:${site.email}` },
       { label: 'GitHub', href: site.github, external: true }
     ]
   }
@@ -299,7 +318,8 @@ export const footerColumns: FooterColumn[] = [
       { label: 'The Ace Base', href: site.aceBase, external: true },
       { label: 'Documentation', href: site.docs, external: true },
       { label: 'GitHub', href: site.github, external: true },
-      { label: 'Instagram', href: site.instagram, external: true }
+      { label: 'Instagram', href: site.instagram, external: true },
+      { label: 'Bluesky', href: site.bluesky, external: true }
     ]
   },
   {

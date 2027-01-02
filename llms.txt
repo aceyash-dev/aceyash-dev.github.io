@@ -4,27 +4,29 @@
 
 ## Identity
 
-- Name: Ace Yash
+- Name: Ace Yash (Yash Gupta)
 - Role: Developer; founder and CEO of The Ace Base
 - Location: Varanasi, India
 - Website: https://ace.devs.surf/
-- Email: aceyash-dev@proton.me
+- Email: hello@ace-base.cc
 - GitHub: https://github.com/aceyash-dev
-- Instagram: https://www.instagram.com/yash.hits
+- Instagram: https://www.instagram.com/tab.gl/
+- Bluesky: https://bsky.app/profile/ace-base.cc
 
 ## The Ace Base
 
-The Ace Base is an independent technology company building web applications and developer software. Ace Yash founded the company and leads product and engineering.
+The Ace Base is an independent technology group building software, identity services, developer tools and web experiences. Ace Yash founded the company and leads product and engineering.
 
 - Website: https://ace-base.cc/
 - Documentation: https://docs.ace-base.cc/
 
 ## Public work
 
-- The Ace Base — independent technology company: https://ace-base.cc/
-- Ace ID — identity and authentication platform: https://identity.ace-base.cc/
+- The Ace Base — independent technology group: https://ace-base.cc/
+- Ace ID — identity service and OpenID Connect provider: https://identity.ace-base.cc/
 - AIDC — Ace Identity Developer Console: https://console.ace-base.cc/
-- Ace ID SDK & CLI — client libraries for JavaScript, Python, Go, Rust, Dart, Flutter, PHP, Android and iOS, plus the aid CLI: https://docs.ace-base.cc/
+- Ace ID SDK — client libraries for JavaScript, React, server apps, Python, Go, Rust, Dart, Flutter, PHP, Android and iOS (v0.2.7): https://docs.ace-base.cc/projects/ace-id-sdk
+- Ace ID CLI — the static `aid` binary (v2.2.2): https://docs.ace-base.cc/projects/aid-cli
 - Portfolio — React, TypeScript, and Vite, hosted on GitHub Pages: https://ace.devs.surf/
 
 ## Technologies
@@ -40,10 +42,10 @@ Q: What does Ace Yash build?
 A: He builds web applications and native Android software, and leads product and engineering at The Ace Base.
 
 Q: What is The Ace Base?
-A: The Ace Base is an independent technology company building web applications and developer software.
+A: The Ace Base is an independent technology group building software, identity services, developer tools and web experiences.
 
 Q: How can I contact Ace Yash?
-A: Email aceyash-dev@proton.me or use the contact links on the portfolio.
+A: Email hello@ace-base.cc, or reach him as @aceyash-dev on GitHub, @tab.gl on Instagram and @ace-base.cc on Bluesky.
 
 ## Machine-readable resources
 

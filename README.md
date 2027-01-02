@@ -29,7 +29,7 @@ Canonical URL: <https://ace.devs.surf/>
 ## Sections
 
 1. Hero — positioning, dual identity (developer + CEO of The Ace Base), portrait
-2. Selected work — asymmetric editorial grid (The Ace Base, Ace ID, AIDC, Ace ID SDK & CLI)
+2. Selected work — asymmetric editorial grid (The Ace Base, Ace ID, AIDC, Ace ID SDK, Ace ID CLI)
 3. ID card — a pointer-reactive React Bits Profile Card plus the fast facts
 4. The Ace Base — leadership panel (dark, full-bleed)
 5. About — bio, fast facts, and a question-first FAQ (mirrored in JSON-LD/FAQPage)
@@ -44,9 +44,10 @@ Canonical URL: <https://ace.devs.surf/>
 - **React Bits** source-owned components: `BlurText`, `ClickSpark`, `Magnet`,
   `ProfileCard` (the ID card), `RotatingText` (hero meta line), `ShinyText`
   (hero accent), `SpotlightCard`
-- **Magic UI** components: `BlurFade`, `BorderBeam`, `DotPattern`, `Marquee`,
-  `NoiseTexture` (grain), `NumberTicker`, `ScrollProgress`, `Terminal`
-- **Vengeance UI** `LineHoverLink` — footer link hover lines
+- **Magic UI** components: `BlurFade`, `BorderBeam`, `DotPattern`, `MagicCard`
+  (the ID card facts panel), `Marquee`, `NoiseTexture` (grain), `NumberTicker`,
+  `ScrollProgress`, `Terminal`
+- **Vengeance UI** `GlowBorderCard` (project card frames) and `LineHoverLink` (footer link hover lines)
 - **Hugeicons Animated** — the moving icons on every control: arrows, mail,
   copy, chevron, dock tabs, skill checks
 - **Solar Icons** — the static decorative glyphs via `@solar-icons/react`
@@ -138,4 +139,4 @@ more, so the site is fully static on both hosts.
 
 - GitHub: [@aceyash-dev](https://github.com/aceyash-dev)
 - Portfolio: [ace.devs.surf](https://ace.devs.surf)
-- Email: <aceyash-dev@proton.me>
+- Email: <hello@ace-base.cc>

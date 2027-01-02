@@ -86,7 +86,7 @@ export function Hero() {
               </span>
               <span>
                 <Buildings3Icon size={16} aria-hidden="true" />
-                Founder &amp; CEO, The Ace Base
+                The Ace Base
               </span>
               <span>
                 <CodeIcon size={16} aria-hidden="true" />

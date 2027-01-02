@@ -5,7 +5,7 @@ import { Mail01Icon } from './vendor/hugeicons-animated/mail-01';
 import { Buildings3Icon } from '@solar-icons/react/linear/buildings-3';
 import { SectionHeading } from './SectionHeading';
 import { Reveal } from './Reveal';
-import { GithubIcon, InstagramIcon } from './icons';
+import { BlueskyIcon, GithubIcon, InstagramIcon } from './icons';
 import { site } from '../data/site';
 
 /** Contact — one clear ask, magnetic email CTA, and Animate UI CopyButton. */
@@ -42,7 +42,11 @@ export function ContactSection() {
               </a>
               <a href={site.instagram} target="_blank" rel="noopener noreferrer">
                 <InstagramIcon size={16} />
-                @yash.hits
+                {site.instagramHandle}
+              </a>
+              <a href={site.bluesky} target="_blank" rel="noopener noreferrer">
+                <BlueskyIcon size={16} />
+                {site.blueskyHandle}
               </a>
               <a href={site.aceBase} target="_blank" rel="noopener noreferrer">
                 <Buildings3Icon size={16} aria-hidden="true" />

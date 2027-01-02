@@ -3,7 +3,7 @@ import { ArrowUp01Icon } from './vendor/hugeicons-animated/arrow-up-01';
 import { ArrowUpRight01Icon } from './vendor/hugeicons-animated/arrow-up-right-01';
 import { MailOpenIcon } from './vendor/hugeicons-animated/mail-open';
 import { LineHoverLink } from './vendor/vengeance/LineHoverLink';
-import { GithubIcon, InstagramIcon } from './icons';
+import { BlueskyIcon, GithubIcon, InstagramIcon } from './icons';
 import { site } from '../data/site';
 
 /** Brand footer: an orange panel with pill-labelled contact cards, a giant wordmark and emoji stickers. */
@@ -42,6 +42,11 @@ export function SiteFooter() {
               <li>
                 <a href={site.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                   <InstagramIcon size={18} />
+                </a>
+              </li>
+              <li>
+                <a href={site.bluesky} target="_blank" rel="noopener noreferrer" aria-label="Bluesky">
+                  <BlueskyIcon size={18} />
                 </a>
               </li>
               <li>

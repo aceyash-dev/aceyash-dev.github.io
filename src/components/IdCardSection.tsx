@@ -1,4 +1,5 @@
 import ProfileCard from './vendor/reactbits/ProfileCard';
+import { MagicCard } from './vendor/magicui/MagicCard';
 import { SectionHeading } from './SectionHeading';
 import { idCard, profileFacts } from '../data/site';
 
@@ -40,6 +41,7 @@ export function IdCardSection() {
             parallax={6}
           />
 
+          <MagicCard className="id-card-facts-card">
           <dl className="about-facts id-card-facts">
             {profileFacts.map((fact) => (
               <div className="fact" key={fact.label}>
@@ -59,6 +61,7 @@ export function IdCardSection() {
               </div>
             ))}
           </dl>
+          </MagicCard>
         </div>
       </div>
     </section>

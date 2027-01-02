@@ -550,3 +550,133 @@
   .immersive-card { transform: none !important; }
   .page-view--active { animation: none; }
 }
+
+/* --- Vengeance UI GlowBorderCard (project card frames) --- */
+@property --glow-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+@keyframes glow-angle-rotate {
+  to { --glow-angle: 1turn; }
+}
+.glow-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  display: flex;
+  height: 100%;
+}
+.glow-card__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: 1;
+  min-width: 0;
+}
+.glow-card__ring {
+  position: absolute;
+  inset: -6px;
+  border-radius: calc(var(--radius-lg) + 6px);
+  padding: var(--glow-border-width, 2px);
+  background: conic-gradient(
+    from var(--glow-angle),
+    var(--glow-color-1), var(--glow-color-2), var(--glow-color-3), var(--glow-color-4), var(--glow-color-5),
+    var(--glow-color-6), var(--glow-color-7), var(--glow-color-8), var(--glow-color-9), var(--glow-color-10),
+    var(--glow-color-1)
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  filter: blur(var(--glow-blur, 6px));
+  opacity: 0;
+  transition: opacity 0.35s var(--ease);
+  animation: glow-angle-rotate var(--glow-animation-duration, 9s) linear infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+.glow-card:hover .glow-card__ring,
+.glow-card:focus-within .glow-card__ring { opacity: 1; }
+.project-frame .project { flex: 1; }
+
+/* --- Project mock visuals --- */
+.terminal-wrap { position: relative; margin-top: 1.15rem; }
+.mock {
+  position: relative;
+  display: grid;
+  gap: 0.55rem;
+  margin-top: 1.15rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--milk);
+}
+.mock__eyebrow {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.mock__action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: 0.6rem;
+  background: var(--ink);
+  color: var(--milk);
+  font-weight: 600;
+  font-size: var(--step--1);
+}
+.mock__meta { font-size: 0.72rem; color: var(--muted); }
+.mock__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+  font-size: var(--step--1);
+  color: var(--ink-soft);
+}
+.mock__list li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--line);
+}
+.mock__list li:last-child { border-bottom: 0; padding-bottom: 0; }
+.mock__list li::before {
+  content: '';
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: var(--ink);
+  flex: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glow-card__ring { animation: none; }
+}
+
+/* --- Magic UI MagicCard (ID card facts panel) --- */
+.magic-card {
+  position: relative;
+  border: 1px solid transparent;
+  border-radius: var(--radius-lg);
+  padding: clamp(1.1rem, 2.2vw, 1.6rem);
+  overflow: hidden;
+}
+.magic-card__gradient {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 0;
+}
+.magic-card__content {
+  position: relative;
+  z-index: 1;
+}
+.id-card-facts-card { align-self: start; }

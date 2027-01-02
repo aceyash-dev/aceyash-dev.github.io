@@ -44,8 +44,8 @@ License: **MIT + Commons Clause License Condition v1.0**
 Files in `src/components/vendor/magicui/` are adapted from
 [Magic UI](https://magicui.design/) ([source repository](https://github.com/magicuidesign/magicui)).
 
-Components used: `BlurFade`, `BorderBeam`, `DotPattern`, `Marquee`,
-`NoiseTexture` (the grain over images and panels), `NumberTicker`,
+Components used: `BlurFade`, `BorderBeam`, `DotPattern`, `MagicCard`,
+`Marquee`, `NoiseTexture` (the grain over images and panels), `NumberTicker`,
 `ScrollProgress`, and `Terminal`.
 
 License: **MIT** — Copyright (c) Magic UI.
@@ -67,7 +67,8 @@ License: **MIT** — icon shapes from the free Hugeicons set
 ## Vengeance UI
 
 `src/components/vendor/vengeance/LineHoverLink.tsx` and `LineHoverLink.css` are
-adapted from Vengeance UI's [Line Hover Link](https://www.vengenceui.com/components/line-hover-link)
+adapted from Vengeance UI's [Line Hover Link](https://www.vengenceui.com/components/line-hover-link),
+and `GlowBorderCard.tsx` from its [Glow Border Card](https://www.vengenceui.com/components/glow-border-card),
 by Ashutosh ([source repository](https://github.com/Ashutoshx11/VengeanceUI)).
 
 License: **MIT** — Copyright (c) 2025-2026 Ashutoshx7.
