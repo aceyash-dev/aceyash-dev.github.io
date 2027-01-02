@@ -1198,7 +1198,7 @@ main, .site-footer { position: relative; z-index: 1; }
   .location-grid { grid-template-columns: 1.25fr 1fr; }
 }
 .location-map-wrap { min-width: 0; }
-.location-map { height: clamp(280px, 40vw, 380px); }
+.mc-map.location-map { height: clamp(280px, 40vw, 380px); }
 .location-facts { margin: 0; }
 
 /* Lanyard hero card: the glass badge sits under the stage instead of over it */

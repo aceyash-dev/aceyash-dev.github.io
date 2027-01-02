@@ -74,6 +74,7 @@ export const Map = forwardRef<MapRef, MapProps>(function Map(
   ref
 ) {
   const containerRef = useRef<HTMLDivElement>(null);
+  const resizeObserverRef = useRef<ResizeObserver | null>(null);
   const [mapLib, setMapLib] = useState<MapLibreModule | null>(null);
   const [mapInstance, setMapInstance] = useState<MapLibreGL.Map | null>(null);
   const [isLoaded, setIsLoaded] = useState(false);
@@ -102,6 +103,12 @@ export const Map = forwardRef<MapRef, MapProps>(function Map(
 
         instance.on('load', () => setIsLoaded(true));
 
+        // The map mounts inside a hidden page view; keep its canvas sized to
+        // the container whenever that view becomes visible or the window moves.
+        const observer = new ResizeObserver(() => instance.resize());
+        observer.observe(containerRef.current);
+        resizeObserverRef.current = observer;
+
         setMapLib(lib);
         setMapInstance(instance);
       })
@@ -111,6 +118,8 @@ export const Map = forwardRef<MapRef, MapProps>(function Map(
 
     return () => {
       cancelled = true;
+      resizeObserverRef.current?.disconnect();
+      resizeObserverRef.current = null;
       if (!map) return;
       map.remove();
       setIsLoaded(false);
